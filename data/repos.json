@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:56:05.688Z",
+ "generated": "2026-11-30T13:39:36.338Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,7 +16,7 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 963,
+   "stars": 972,
    "forks": 157,
    "issues": 43,
    "fork": false,
@@ -41,7 +41,7 @@
    "url": "https://github.com/dikeckaan/zte-f50-toolkit",
    "homepage": "",
    "language": "C",
-   "stars": 55,
+   "stars": 56,
    "forks": 13,
    "issues": 1,
    "fork": false,
@@ -57,7 +57,7 @@
    "url": "https://github.com/dikeckaan/mu300-linux-vpn",
    "homepage": "",
    "language": "Python",
-   "stars": 20,
+   "stars": 21,
    "forks": 2,
    "issues": 3,
    "fork": false,
@@ -74,7 +74,7 @@
    "homepage": "",
    "language": "Shell",
    "stars": 16,
-   "forks": 193,
+   "forks": 192,
    "issues": 0,
    "fork": false,
    "archived": false,
@@ -107,13 +107,13 @@
    "language": "Swift",
    "stars": 13,
    "forks": 2,
-   "issues": 0,
+   "issues": 1,
    "fork": false,
    "archived": false,
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-11-29T07:38:05Z"
+   "pushed": "2026-11-30T08:36:31Z"
   },
   {
    "name": "f50-magisk-modules",
@@ -654,7 +654,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-11-28T13:10:40Z"
+   "pushed": "2026-11-29T13:30:10Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -670,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-11-28T11:44:37Z"
+   "pushed": "2026-11-29T11:56:06Z"
   },
   {
    "name": "keyflow-gallery",
