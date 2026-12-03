@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-01T21:03:13.689Z",
+ "generated": "2026-12-03T02:16:12.581Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
   "bio": "Computer Engineer, linux lover. Developer",
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
-  "followers": 95,
-  "public_repos": 175
+  "followers": 97,
+  "public_repos": 176
  },
  "repos": [
   {
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 979,
-   "forks": 159,
-   "issues": 42,
+   "stars": 989,
+   "forks": 160,
+   "issues": 43,
    "fork": false,
    "archived": false,
    "topics": [
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-01T02:26:31Z"
+   "pushed": "2026-12-02T02:53:17Z"
   },
   {
    "name": "mu5358-linux",
@@ -641,22 +641,6 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
-   "name": "dikeckaan",
-   "description": "",
-   "url": "https://github.com/dikeckaan/dikeckaan",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-11-30T15:38:39Z"
-  },
-  {
    "name": "dikeckaan.github.io",
    "description": "my web site",
    "url": "https://github.com/dikeckaan/dikeckaan.github.io",
@@ -670,7 +654,23 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-11-30T13:39:37Z"
+   "pushed": "2026-12-02T13:54:47Z"
+  },
+  {
+   "name": "dikeckaan",
+   "description": "",
+   "url": "https://github.com/dikeckaan/dikeckaan",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2020-10-24T21:55:41Z",
+   "pushed": "2026-12-01T22:47:06Z"
   },
   {
    "name": "keyflow-gallery",
@@ -1258,6 +1258,22 @@
    "license": "MIT",
    "created": "2017-11-22T17:47:13Z",
    "pushed": "2016-09-06T04:01:29Z"
+  },
+  {
+   "name": "nord-linux",
+   "description": "Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.",
+   "url": "https://github.com/dikeckaan/nord-linux",
+   "homepage": "",
+   "language": "Shell",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-2.0",
+   "created": "2026-12-02T13:51:57Z",
+   "pushed": "2026-12-02T22:16:30Z"
   },
   {
    "name": "oneplus-nord-latest-ota-flasher",
