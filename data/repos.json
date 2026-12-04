@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:16:12.581Z",
+ "generated": "2026-12-04T04:16:59.708Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 989,
-   "forks": 160,
-   "issues": 43,
+   "stars": 991,
+   "forks": 161,
+   "issues": 44,
    "fork": false,
    "archived": false,
    "topics": [
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-02T02:53:17Z"
+   "pushed": "2026-12-03T07:41:00Z"
   },
   {
    "name": "mu5358-linux",
@@ -121,7 +121,7 @@
    "url": "https://github.com/dikeckaan/mu5358-linux",
    "homepage": "https://kaandikec.com/mu5358-linux/",
    "language": "C",
-   "stars": 7,
+   "stars": 8,
    "forks": 2,
    "issues": 2,
    "fork": false,
@@ -155,6 +155,22 @@
    "pushed": "2026-06-12T21:59:33Z"
   },
   {
+   "name": "internetmerge",
+   "description": "Bond multiple network links into faster total internet — cross-platform, Mac-first (Connectify Dispatcher style)",
+   "url": "https://github.com/dikeckaan/internetmerge",
+   "homepage": "",
+   "language": "Go",
+   "stars": 7,
+   "forks": 1,
+   "issues": 2,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2026-05-30T10:24:33Z",
+   "pushed": "2026-06-09T20:24:20Z"
+  },
+  {
    "name": "magisk-zte-f50-statusbot",
    "description": "Telegram bot for ZTE F50 (rooted Android): status, AT, shell, ZTE perf, IMEI/SMS, tailscale toggle, speedtest, /update via GitHub",
    "url": "https://github.com/dikeckaan/magisk-zte-f50-statusbot",
@@ -169,22 +185,6 @@
    "license": "GPL-3.0",
    "created": "2026-05-18T21:33:34Z",
    "pushed": "2026-06-12T21:47:41Z"
-  },
-  {
-   "name": "internetmerge",
-   "description": "Bond multiple network links into faster total internet — cross-platform, Mac-first (Connectify Dispatcher style)",
-   "url": "https://github.com/dikeckaan/internetmerge",
-   "homepage": "",
-   "language": "Go",
-   "stars": 6,
-   "forks": 1,
-   "issues": 2,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-05-30T10:24:33Z",
-   "pushed": "2026-06-09T20:24:20Z"
   },
   {
    "name": "OpenEUICC-5ber",
@@ -641,22 +641,6 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
-   "name": "dikeckaan.github.io",
-   "description": "my web site",
-   "url": "https://github.com/dikeckaan/dikeckaan.github.io",
-   "homepage": "",
-   "language": "HTML",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-02T13:54:47Z"
-  },
-  {
    "name": "dikeckaan",
    "description": "",
    "url": "https://github.com/dikeckaan/dikeckaan",
@@ -670,7 +654,23 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-01T22:47:06Z"
+   "pushed": "2026-12-03T03:56:50Z"
+  },
+  {
+   "name": "dikeckaan.github.io",
+   "description": "my web site",
+   "url": "https://github.com/dikeckaan/dikeckaan.github.io",
+   "homepage": "",
+   "language": "HTML",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2019-06-23T07:23:06Z",
+   "pushed": "2026-12-03T02:16:13Z"
   },
   {
    "name": "keyflow-gallery",
@@ -1273,7 +1273,7 @@
    "topics": [],
    "license": "GPL-2.0",
    "created": "2026-12-02T13:51:57Z",
-   "pushed": "2026-12-02T22:16:30Z"
+   "pushed": "2026-12-03T13:16:47Z"
   },
   {
    "name": "oneplus-nord-latest-ota-flasher",
