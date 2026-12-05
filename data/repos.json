@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T04:16:59.708Z",
+ "generated": "2026-12-05T11:56:53.227Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
   "bio": "Computer Engineer, linux lover. Developer",
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
-  "followers": 97,
+  "followers": 99,
   "public_repos": 176
  },
  "repos": [
@@ -16,8 +16,8 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 991,
-   "forks": 161,
+   "stars": 1000,
+   "forks": 162,
    "issues": 44,
    "fork": false,
    "archived": false,
@@ -41,7 +41,7 @@
    "url": "https://github.com/dikeckaan/zte-f50-toolkit",
    "homepage": "",
    "language": "C",
-   "stars": 58,
+   "stars": 59,
    "forks": 13,
    "issues": 1,
    "fork": false,
@@ -74,7 +74,7 @@
    "homepage": "",
    "language": "Shell",
    "stars": 16,
-   "forks": 192,
+   "forks": 193,
    "issues": 0,
    "fork": false,
    "archived": false,
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-03T07:41:00Z"
+   "pushed": "2026-12-05T07:57:51Z"
   },
   {
    "name": "mu5358-linux",
@@ -193,7 +193,7 @@
    "homepage": "",
    "language": "Kotlin",
    "stars": 5,
-   "forks": 2,
+   "forks": 1,
    "issues": 0,
    "fork": false,
    "archived": false,
@@ -654,7 +654,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-03T03:56:50Z"
+   "pushed": "2026-12-04T05:21:08Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -670,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-03T02:16:13Z"
+   "pushed": "2026-12-04T04:17:01Z"
   },
   {
    "name": "keyflow-gallery",
@@ -1273,7 +1273,7 @@
    "topics": [],
    "license": "GPL-2.0",
    "created": "2026-12-02T13:51:57Z",
-   "pushed": "2026-12-03T13:16:47Z"
+   "pushed": "2026-12-04T06:39:05Z"
   },
   {
    "name": "oneplus-nord-latest-ota-flasher",
