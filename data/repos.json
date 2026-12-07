@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:53:34.420Z",
+ "generated": "2026-12-07T13:24:57.766Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,8 +16,8 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1005,
-   "forks": 162,
+   "stars": 1014,
+   "forks": 164,
    "issues": 44,
    "fork": false,
    "archived": false,
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-06T07:44:13Z"
+   "pushed": "2026-12-07T08:27:27Z"
   },
   {
    "name": "mu5358-linux",
@@ -121,7 +121,7 @@
    "url": "https://github.com/dikeckaan/mu5358-linux",
    "homepage": "https://kaandikec.com/mu5358-linux/",
    "language": "C",
-   "stars": 8,
+   "stars": 9,
    "forks": 2,
    "issues": 2,
    "fork": false,
@@ -641,6 +641,22 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
+   "name": "claude-qwen",
+   "description": "Run Claude Code with a local Qwen3.8-27B (or any GGUF) model via llama.cpp on Apple Silicon",
+   "url": "https://github.com/dikeckaan/claude-qwen",
+   "homepage": "",
+   "language": "Shell",
+   "stars": 1,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2026-11-08T12:28:27Z",
+   "pushed": "2026-12-07T13:10:34Z"
+  },
+  {
    "name": "dikeckaan",
    "description": "",
    "url": "https://github.com/dikeckaan/dikeckaan",
@@ -654,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-05T13:27:59Z"
+   "pushed": "2026-12-06T13:38:39Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -670,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-05T11:56:54Z"
+   "pushed": "2026-12-06T11:53:35Z"
   },
   {
    "name": "keyflow-gallery",
@@ -687,22 +703,6 @@
    "license": "",
    "created": "2026-08-29T09:36:21Z",
    "pushed": "2026-11-12T22:10:46Z"
-  },
-  {
-   "name": "claude-qwen",
-   "description": "Run Claude Code with a local Qwen3.8-27B (or any GGUF) model via llama.cpp on Apple Silicon",
-   "url": "https://github.com/dikeckaan/claude-qwen",
-   "homepage": "",
-   "language": "Shell",
-   "stars": 1,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-11-08T12:28:27Z",
-   "pushed": "2026-11-08T21:18:09Z"
   },
   {
    "name": "kindle-apps",
@@ -1260,6 +1260,22 @@
    "pushed": "2016-09-06T04:01:29Z"
   },
   {
+   "name": "homebrew-claude-qwen",
+   "description": "Homebrew tap for claude-qwen",
+   "url": "https://github.com/dikeckaan/homebrew-claude-qwen",
+   "homepage": "",
+   "language": "Ruby",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-11-08T13:31:28Z",
+   "pushed": "2026-12-07T13:11:07Z"
+  },
+  {
    "name": "nord-linux",
    "description": "Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.",
    "url": "https://github.com/dikeckaan/nord-linux",
@@ -1418,22 +1434,6 @@
    "license": "MIT",
    "created": "2026-11-11T09:04:25Z",
    "pushed": "2026-11-11T09:09:44Z"
-  },
-  {
-   "name": "homebrew-claude-qwen",
-   "description": "Homebrew tap for claude-qwen",
-   "url": "https://github.com/dikeckaan/homebrew-claude-qwen",
-   "homepage": "",
-   "language": "Ruby",
-   "stars": 0,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "MIT",
-   "created": "2026-11-08T13:31:28Z",
-   "pushed": "2026-11-08T21:18:14Z"
   },
   {
    "name": "pos-foto-makinesi",
