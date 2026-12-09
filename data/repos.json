@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:25:30.159Z",
+ "generated": "2026-12-09T16:43:20.867Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1025,
-   "forks": 169,
-   "issues": 24,
+   "stars": 1067,
+   "forks": 173,
+   "issues": 13,
    "fork": false,
    "archived": false,
    "topics": [
@@ -33,7 +33,7 @@
    ],
    "license": "",
    "created": "2026-09-16T18:51:14Z",
-   "pushed": "2026-12-08T14:25:18Z"
+   "pushed": "2026-12-09T09:32:32Z"
   },
   {
    "name": "zte-f50-toolkit",
@@ -41,9 +41,9 @@
    "url": "https://github.com/dikeckaan/zte-f50-toolkit",
    "homepage": "",
    "language": "C",
-   "stars": 59,
+   "stars": 60,
    "forks": 13,
-   "issues": 1,
+   "issues": 3,
    "fork": false,
    "archived": false,
    "topics": [],
@@ -57,7 +57,7 @@
    "url": "https://github.com/dikeckaan/mu300-linux-vpn",
    "homepage": "",
    "language": "Python",
-   "stars": 21,
+   "stars": 23,
    "forks": 2,
    "issues": 3,
    "fork": false,
@@ -65,7 +65,7 @@
    "topics": [],
    "license": "",
    "created": "2026-10-09T18:25:19Z",
-   "pushed": "2026-10-18T07:46:21Z"
+   "pushed": "2026-12-08T22:04:33Z"
   },
   {
    "name": "MacOS-Workflow-VNC",
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-08T02:13:45Z"
+   "pushed": "2026-12-09T11:36:38Z"
   },
   {
    "name": "mu5358-linux",
@@ -121,7 +121,7 @@
    "url": "https://github.com/dikeckaan/mu5358-linux",
    "homepage": "https://kaandikec.com/mu5358-linux/",
    "language": "C",
-   "stars": 9,
+   "stars": 11,
    "forks": 2,
    "issues": 2,
    "fork": false,
@@ -241,7 +241,7 @@
    "topics": [],
    "license": "",
    "created": "2026-10-13T10:50:43Z",
-   "pushed": "2026-12-07T20:04:16Z"
+   "pushed": "2026-12-09T08:23:53Z"
   },
   {
    "name": "u30prov2ray",
@@ -641,22 +641,6 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
-   "name": "dikeckaan",
-   "description": "",
-   "url": "https://github.com/dikeckaan/dikeckaan",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-07T15:36:46Z"
-  },
-  {
    "name": "claude-qwen",
    "description": "Run Claude Code with a local Qwen3.8-27B (or any GGUF) model via llama.cpp on Apple Silicon",
    "url": "https://github.com/dikeckaan/claude-qwen",
@@ -670,7 +654,23 @@
    "topics": [],
    "license": "",
    "created": "2026-11-08T12:28:27Z",
-   "pushed": "2026-12-07T13:35:42Z"
+   "pushed": "2026-12-09T08:52:52Z"
+  },
+  {
+   "name": "dikeckaan",
+   "description": "",
+   "url": "https://github.com/dikeckaan/dikeckaan",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2020-10-24T21:55:41Z",
+   "pushed": "2026-12-08T15:38:02Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -686,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-07T13:24:59Z"
+   "pushed": "2026-12-08T14:25:31Z"
   },
   {
    "name": "keyflow-gallery",
@@ -1273,7 +1273,7 @@
    "topics": [],
    "license": "MIT",
    "created": "2026-11-08T13:31:28Z",
-   "pushed": "2026-12-07T13:36:06Z"
+   "pushed": "2026-12-09T08:53:02Z"
   },
   {
    "name": "nord-linux",
