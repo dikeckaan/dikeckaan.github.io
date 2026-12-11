@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:10:08.858Z",
+ "generated": "2026-12-11T19:32:55.425Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1090,
-   "forks": 175,
-   "issues": 8,
+   "stars": 1103,
+   "forks": 176,
+   "issues": 9,
    "fork": false,
    "archived": false,
    "topics": [
@@ -74,7 +74,7 @@
    "homepage": "",
    "language": "Shell",
    "stars": 16,
-   "forks": 193,
+   "forks": 191,
    "issues": 0,
    "fork": false,
    "archived": false,
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-10T03:15:53Z"
+   "pushed": "2026-12-11T15:18:44Z"
   },
   {
    "name": "mu5358-linux",
@@ -121,7 +121,7 @@
    "url": "https://github.com/dikeckaan/mu5358-linux",
    "homepage": "https://kaandikec.com/mu5358-linux/",
    "language": "C",
-   "stars": 12,
+   "stars": 13,
    "forks": 2,
    "issues": 2,
    "fork": false,
@@ -654,7 +654,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-09T18:00:10Z"
+   "pushed": "2026-12-10T19:49:46Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -670,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-09T16:43:22Z"
+   "pushed": "2026-12-10T18:10:10Z"
   },
   {
    "name": "claude-qwen",
@@ -1260,6 +1260,32 @@
    "pushed": "2016-09-06T04:01:29Z"
   },
   {
+   "name": "swagger-dark-ui",
+   "description": "Dark-themed Swagger UI showcase — every OpenAPI 3.1 feature, live on GitHub Pages",
+   "url": "https://github.com/dikeckaan/swagger-dark-ui",
+   "homepage": "https://oasforge.dev",
+   "language": "JavaScript",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "api-documentation",
+    "openapi",
+    "openapi3",
+    "openapi3-1",
+    "openapi3-validation",
+    "openapi30",
+    "openapi31",
+    "openapi32",
+    "swagger"
+   ],
+   "license": "",
+   "created": "2026-07-08T09:17:50Z",
+   "pushed": "2026-12-11T13:53:21Z"
+  },
+  {
    "name": "homebrew-claude-qwen",
    "description": "Homebrew tap for claude-qwen",
    "url": "https://github.com/dikeckaan/homebrew-claude-qwen",
@@ -1370,32 +1396,6 @@
    "license": "",
    "created": "2026-11-20T13:22:15Z",
    "pushed": "2026-11-20T13:27:25Z"
-  },
-  {
-   "name": "swagger-dark-ui",
-   "description": "Dark-themed Swagger UI showcase — every OpenAPI 3.1 feature, live on GitHub Pages",
-   "url": "https://github.com/dikeckaan/swagger-dark-ui",
-   "homepage": "https://oasforge.dev",
-   "language": "JavaScript",
-   "stars": 0,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [
-    "api-documentation",
-    "openapi",
-    "openapi3",
-    "openapi3-1",
-    "openapi3-validation",
-    "openapi30",
-    "openapi31",
-    "openapi32",
-    "swagger"
-   ],
-   "license": "",
-   "created": "2026-07-08T09:17:50Z",
-   "pushed": "2026-11-17T12:17:45Z"
   },
   {
    "name": "boreas",
