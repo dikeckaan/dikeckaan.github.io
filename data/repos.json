@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:32:55.425Z",
+ "generated": "2026-12-12T18:12:15.500Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1103,
-   "forks": 176,
-   "issues": 9,
+   "stars": 1111,
+   "forks": 178,
+   "issues": 11,
    "fork": false,
    "archived": false,
    "topics": [
@@ -41,7 +41,7 @@
    "url": "https://github.com/dikeckaan/zte-f50-toolkit",
    "homepage": "",
    "language": "C",
-   "stars": 60,
+   "stars": 61,
    "forks": 13,
    "issues": 3,
    "fork": false,
@@ -57,7 +57,7 @@
    "url": "https://github.com/dikeckaan/mu300-linux-vpn",
    "homepage": "",
    "language": "Python",
-   "stars": 24,
+   "stars": 25,
    "forks": 2,
    "issues": 3,
    "fork": false,
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-11T15:18:44Z"
+   "pushed": "2026-12-12T09:42:33Z"
   },
   {
    "name": "mu5358-linux",
@@ -121,7 +121,7 @@
    "url": "https://github.com/dikeckaan/mu5358-linux",
    "homepage": "https://kaandikec.com/mu5358-linux/",
    "language": "C",
-   "stars": 13,
+   "stars": 14,
    "forks": 2,
    "issues": 2,
    "fork": false,
@@ -654,7 +654,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-10T19:49:46Z"
+   "pushed": "2026-12-11T21:00:28Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -670,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-10T18:10:10Z"
+   "pushed": "2026-12-11T19:32:56Z"
   },
   {
    "name": "claude-qwen",
@@ -1426,8 +1426,8 @@
    "homepage": "",
    "language": "Java",
    "stars": 0,
-   "forks": 0,
-   "issues": 0,
+   "forks": 1,
+   "issues": 1,
    "fork": false,
    "archived": false,
    "topics": [],
