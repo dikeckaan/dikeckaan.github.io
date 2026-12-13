@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:12:15.500Z",
+ "generated": "2026-12-13T17:41:24.491Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -7,7 +7,7 @@
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
   "followers": 101,
-  "public_repos": 176
+  "public_repos": 178
  },
  "repos": [
   {
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1111,
-   "forks": 178,
-   "issues": 11,
+   "stars": 1118,
+   "forks": 179,
+   "issues": 12,
    "fork": false,
    "archived": false,
    "topics": [
@@ -33,7 +33,7 @@
    ],
    "license": "",
    "created": "2026-09-16T18:51:14Z",
-   "pushed": "2026-12-09T17:35:20Z"
+   "pushed": "2026-12-13T12:48:14Z"
   },
   {
    "name": "zte-f50-toolkit",
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-12T09:42:33Z"
+   "pushed": "2026-12-13T04:36:27Z"
   },
   {
    "name": "mu5358-linux",
@@ -241,7 +241,7 @@
    "topics": [],
    "license": "",
    "created": "2026-10-13T10:50:43Z",
-   "pushed": "2026-12-09T08:23:53Z"
+   "pushed": "2026-12-13T12:55:51Z"
   },
   {
    "name": "u30prov2ray",
@@ -641,6 +641,22 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
+   "name": "evren-army",
+   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
+   "url": "https://github.com/dikeckaan/evren-army",
+   "homepage": "",
+   "language": "Python",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-12-13T09:57:06Z",
+   "pushed": "2026-12-13T15:54:20Z"
+  },
+  {
    "name": "dikeckaan",
    "description": "",
    "url": "https://github.com/dikeckaan/dikeckaan",
@@ -654,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-11T21:00:28Z"
+   "pushed": "2026-12-12T19:45:59Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -670,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-11T19:32:56Z"
+   "pushed": "2026-12-12T18:12:16Z"
   },
   {
    "name": "claude-qwen",
@@ -1260,6 +1276,22 @@
    "pushed": "2016-09-06T04:01:29Z"
   },
   {
+   "name": "v50-simmode",
+   "description": "Magisk module: web panel to switch SIM mode and network mode on the ZTE V50 5G hotspot",
+   "url": "https://github.com/dikeckaan/v50-simmode",
+   "homepage": "",
+   "language": "Shell",
+   "stars": 0,
+   "forks": 1,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2026-12-12T20:54:05Z",
+   "pushed": "2026-12-12T22:51:18Z"
+  },
+  {
    "name": "swagger-dark-ui",
    "description": "Dark-themed Swagger UI showcase — every OpenAPI 3.1 feature, live on GitHub Pages",
    "url": "https://github.com/dikeckaan/swagger-dark-ui",
@@ -1309,7 +1341,7 @@
    "language": "Shell",
    "stars": 0,
    "forks": 0,
-   "issues": 0,
+   "issues": 1,
    "fork": false,
    "archived": false,
    "topics": [],
