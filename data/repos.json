@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T17:41:24.491Z",
+ "generated": "2026-12-14T19:14:06.425Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
   "bio": "Computer Engineer, linux lover. Developer",
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
-  "followers": 101,
+  "followers": 103,
   "public_repos": 178
  },
  "repos": [
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1118,
-   "forks": 179,
-   "issues": 12,
+   "stars": 1125,
+   "forks": 181,
+   "issues": 14,
    "fork": false,
    "archived": false,
    "topics": [
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-13T04:36:27Z"
+   "pushed": "2026-12-14T14:23:43Z"
   },
   {
    "name": "mu5358-linux",
@@ -641,22 +641,6 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
-   "name": "evren-army",
-   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
-   "url": "https://github.com/dikeckaan/evren-army",
-   "homepage": "",
-   "language": "Python",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "MIT",
-   "created": "2026-12-13T09:57:06Z",
-   "pushed": "2026-12-13T15:54:20Z"
-  },
-  {
    "name": "dikeckaan",
    "description": "",
    "url": "https://github.com/dikeckaan/dikeckaan",
@@ -670,7 +654,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-12T19:45:59Z"
+   "pushed": "2026-12-13T19:12:34Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -686,7 +670,23 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-12T18:12:16Z"
+   "pushed": "2026-12-13T17:41:26Z"
+  },
+  {
+   "name": "evren-army",
+   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
+   "url": "https://github.com/dikeckaan/evren-army",
+   "homepage": "",
+   "language": "Python",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-12-13T09:57:06Z",
+   "pushed": "2026-12-13T15:54:20Z"
   },
   {
    "name": "claude-qwen",
