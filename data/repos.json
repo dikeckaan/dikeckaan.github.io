@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T19:14:06.425Z",
+ "generated": "2026-12-15T23:04:50.141Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
   "bio": "Computer Engineer, linux lover. Developer",
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
-  "followers": 103,
+  "followers": 105,
   "public_repos": 178
  },
  "repos": [
@@ -16,8 +16,8 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1125,
-   "forks": 181,
+   "stars": 1137,
+   "forks": 183,
    "issues": 14,
    "fork": false,
    "archived": false,
@@ -33,7 +33,7 @@
    ],
    "license": "",
    "created": "2026-09-16T18:51:14Z",
-   "pushed": "2026-12-13T12:48:14Z"
+   "pushed": "2026-12-15T15:00:04Z"
   },
   {
    "name": "zte-f50-toolkit",
@@ -47,9 +47,9 @@
    "fork": false,
    "archived": false,
    "topics": [],
-   "license": "",
+   "license": "GPL-3.0",
    "created": "2026-05-21T21:19:42Z",
-   "pushed": "2026-09-12T21:24:36Z"
+   "pushed": "2026-12-15T10:32:30Z"
   },
   {
    "name": "mu300-linux-vpn",
@@ -113,7 +113,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-14T14:23:43Z"
+   "pushed": "2026-12-15T14:04:04Z"
   },
   {
    "name": "mu5358-linux",
@@ -123,7 +123,7 @@
    "language": "C",
    "stars": 14,
    "forks": 2,
-   "issues": 2,
+   "issues": 4,
    "fork": false,
    "archived": false,
    "topics": [
@@ -137,6 +137,22 @@
    "license": "",
    "created": "2026-10-30T04:22:30Z",
    "pushed": "2026-11-03T21:07:58Z"
+  },
+  {
+   "name": "internetmerge",
+   "description": "Bond multiple network links into faster total internet — cross-platform, Mac-first (Connectify Dispatcher style)",
+   "url": "https://github.com/dikeckaan/internetmerge",
+   "homepage": "",
+   "language": "Go",
+   "stars": 7,
+   "forks": 1,
+   "issues": 2,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "Apache-2.0",
+   "created": "2026-05-30T10:24:33Z",
+   "pushed": "2026-12-15T10:32:56Z"
   },
   {
    "name": "f50-magisk-modules",
@@ -155,22 +171,6 @@
    "pushed": "2026-06-12T21:59:33Z"
   },
   {
-   "name": "internetmerge",
-   "description": "Bond multiple network links into faster total internet — cross-platform, Mac-first (Connectify Dispatcher style)",
-   "url": "https://github.com/dikeckaan/internetmerge",
-   "homepage": "",
-   "language": "Go",
-   "stars": 7,
-   "forks": 1,
-   "issues": 2,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-05-30T10:24:33Z",
-   "pushed": "2026-06-09T20:24:20Z"
-  },
-  {
    "name": "magisk-zte-f50-statusbot",
    "description": "Telegram bot for ZTE F50 (rooted Android): status, AT, shell, ZTE perf, IMEI/SMS, tailscale toggle, speedtest, /update via GitHub",
    "url": "https://github.com/dikeckaan/magisk-zte-f50-statusbot",
@@ -185,22 +185,6 @@
    "license": "GPL-3.0",
    "created": "2026-05-18T21:33:34Z",
    "pushed": "2026-06-12T21:47:41Z"
-  },
-  {
-   "name": "OpenEUICC-5ber",
-   "description": "OpenEUICC build with 5ber eSIM support: a free, open-source Local Profile Assistant for Android.",
-   "url": "https://github.com/dikeckaan/OpenEUICC-5ber",
-   "homepage": "",
-   "language": "Kotlin",
-   "stars": 5,
-   "forks": 1,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "GPL-3.0",
-   "created": "2025-01-19T20:41:46Z",
-   "pushed": "2025-01-19T22:28:30Z"
   },
   {
    "name": "mf286r-telnet-openwrt-exploit",
@@ -223,9 +207,49 @@
     "tftp64",
     "zte-mf286r"
    ],
-   "license": "",
+   "license": "CC-BY-4.0",
    "created": "2024-11-23T08:49:32Z",
-   "pushed": "2024-11-23T08:55:57Z"
+   "pushed": "2026-12-15T10:32:58Z"
+  },
+  {
+   "name": "OpenEUICC-5ber",
+   "description": "OpenEUICC build with 5ber eSIM support: a free, open-source Local Profile Assistant for Android.",
+   "url": "https://github.com/dikeckaan/OpenEUICC-5ber",
+   "homepage": "",
+   "language": "Kotlin",
+   "stars": 5,
+   "forks": 1,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-3.0",
+   "created": "2025-01-19T20:41:46Z",
+   "pushed": "2025-01-19T22:28:30Z"
+  },
+  {
+   "name": "dikec-control-panel",
+   "description": "ZTE F50 için xray tabanlı VPN + web panel + Telegram bot + SMS merkezi (tek ortak backend)",
+   "url": "https://github.com/dikeckaan/dikec-control-panel",
+   "homepage": "",
+   "language": "Shell",
+   "stars": 4,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "android",
+    "magisk",
+    "sms",
+    "telegram-bot",
+    "vpn",
+    "xray",
+    "zte-f50"
+   ],
+   "license": "GPL-3.0",
+   "created": "2026-06-26T20:56:05Z",
+   "pushed": "2026-12-15T10:32:32Z"
   },
   {
    "name": "mu300-linux-mirror",
@@ -258,30 +282,6 @@
    "license": "GPL-3.0",
    "created": "2026-08-02T08:34:21Z",
    "pushed": "2026-08-02T08:51:51Z"
-  },
-  {
-   "name": "dikec-control-panel",
-   "description": "ZTE F50 için xray tabanlı VPN + web panel + Telegram bot + SMS merkezi (tek ortak backend)",
-   "url": "https://github.com/dikeckaan/dikec-control-panel",
-   "homepage": "",
-   "language": "Shell",
-   "stars": 4,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [
-    "android",
-    "magisk",
-    "sms",
-    "telegram-bot",
-    "vpn",
-    "xray",
-    "zte-f50"
-   ],
-   "license": "",
-   "created": "2026-06-26T20:56:05Z",
-   "pushed": "2026-07-04T17:12:04Z"
   },
   {
    "name": "magisk-zte-f50-lite-mem",
@@ -332,6 +332,22 @@
    "pushed": "2022-07-03T21:03:52Z"
   },
   {
+   "name": "flutter-sni-bughost-checker",
+   "description": "Flutter app that checks SNI/HTTPS reachability for a list of hosts — bulk verification, saved host lists, successful-host export, light/dark themes.",
+   "url": "https://github.com/dikeckaan/flutter-sni-bughost-checker",
+   "homepage": "",
+   "language": "C++",
+   "stars": 3,
+   "forks": 2,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2024-11-03T10:54:53Z",
+   "pushed": "2026-12-15T10:32:54Z"
+  },
+  {
    "name": "zte-u30-pro-launcher",
    "description": "ZTE MU5358 (U30 Pro) UFI router icin ozel launcher + Magisk modulu — 240x240 yuvarlak dokunmatik ekran, Kotlin/Canvas, Gradle'siz",
    "url": "https://github.com/dikeckaan/zte-u30-pro-launcher",
@@ -343,9 +359,9 @@
    "fork": false,
    "archived": false,
    "topics": [],
-   "license": "",
+   "license": "GPL-3.0",
    "created": "2026-09-08T21:43:29Z",
-   "pushed": "2026-10-25T20:06:18Z"
+   "pushed": "2026-12-15T10:32:35Z"
   },
   {
    "name": "zte-ums9620-kernel-5.4.254",
@@ -364,20 +380,20 @@
    "pushed": "2026-09-16T19:06:49Z"
   },
   {
-   "name": "flutter-sni-bughost-checker",
-   "description": "Flutter app that checks a list of hosts for working HTTPS / SNI and keeps the ones that pass.",
-   "url": "https://github.com/dikeckaan/flutter-sni-bughost-checker",
+   "name": "magisk-zte-f50-wireless-adb-keeper",
+   "description": "Forces wireless ADB on port 55555 every boot (avoids UFI conflict) — ZTE F50 Magisk module",
+   "url": "https://github.com/dikeckaan/magisk-zte-f50-wireless-adb-keeper",
    "homepage": "",
-   "language": "C++",
+   "language": "Shell",
    "stars": 3,
-   "forks": 2,
+   "forks": 0,
    "issues": 0,
    "fork": false,
    "archived": false,
    "topics": [],
-   "license": "",
-   "created": "2024-11-03T10:54:53Z",
-   "pushed": "2025-05-10T09:47:15Z"
+   "license": "GPL-3.0",
+   "created": "2026-05-18T21:25:37Z",
+   "pushed": "2026-08-04T12:42:52Z"
   },
   {
    "name": "Sienna-GSI-Automation",
@@ -428,6 +444,54 @@
    "pushed": "2020-08-20T18:49:15Z"
   },
   {
+   "name": "clawdbot-cloudflare-worker-ai",
+   "description": "Cloudflare Workers AI proxy with OpenAI- and Ollama-compatible endpoints — SSE/NDJSON streaming, bearer-token auth, zero runtime deps beyond Hono.",
+   "url": "https://github.com/dikeckaan/clawdbot-cloudflare-worker-ai",
+   "homepage": "",
+   "language": "TypeScript",
+   "stars": 2,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-01-25T22:26:42Z",
+   "pushed": "2026-12-15T10:32:50Z"
+  },
+  {
+   "name": "Android-Full-Partition-Backup",
+   "description": "Two batch scripts that list an Android device's partitions over ADB and back up the selected ones. Requires root or a custom recovery (TWRP, OrangeFox).",
+   "url": "https://github.com/dikeckaan/Android-Full-Partition-Backup",
+   "homepage": "",
+   "language": "Batchfile",
+   "stars": 2,
+   "forks": 2,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-3.0",
+   "created": "2024-02-16T12:33:09Z",
+   "pushed": "2026-12-15T10:32:42Z"
+  },
+  {
+   "name": "u30p-launcher",
+   "description": "Zero-dependency native launcher for the ZTE MU5358 (U30 Pro) round 240x240 screen. No Gradle, no AndroidX, 48 KB APK.",
+   "url": "https://github.com/dikeckaan/u30p-launcher",
+   "homepage": "",
+   "language": "Kotlin",
+   "stars": 2,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-3.0",
+   "created": "2026-08-02T07:58:09Z",
+   "pushed": "2026-12-15T10:32:36Z"
+  },
+  {
    "name": "forza-horizon-6-telemetry-dashboard",
    "description": "Free real-time Forza Horizon 6 telemetry dashboard: tachometer, live 3D car with real models, track map, charts, lap & sprint timing, recording/replay. Windows, macOS, Linux, Android, iOS, iPad.",
    "url": "https://github.com/dikeckaan/forza-horizon-6-telemetry-dashboard",
@@ -463,38 +527,6 @@
    "license": "",
    "created": "2026-09-27T21:20:05Z",
    "pushed": "2026-09-27T22:03:16Z"
-  },
-  {
-   "name": "u30p-launcher",
-   "description": "Zero-dependency native launcher for the ZTE MU5358 (U30 Pro) round 240x240 screen. No Gradle, no AndroidX, 48 KB APK.",
-   "url": "https://github.com/dikeckaan/u30p-launcher",
-   "homepage": "",
-   "language": "Kotlin",
-   "stars": 2,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-08-02T07:58:09Z",
-   "pushed": "2026-08-04T14:06:40Z"
-  },
-  {
-   "name": "magisk-zte-f50-wireless-adb-keeper",
-   "description": "Forces wireless ADB on port 55555 every boot (avoids UFI conflict) — ZTE F50 Magisk module",
-   "url": "https://github.com/dikeckaan/magisk-zte-f50-wireless-adb-keeper",
-   "homepage": "",
-   "language": "Shell",
-   "stars": 2,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "GPL-3.0",
-   "created": "2026-05-18T21:25:37Z",
-   "pushed": "2026-08-04T12:42:52Z"
   },
   {
    "name": "magisk-zte-f50-cloudflared-tunnel",
@@ -543,38 +575,6 @@
    "license": "GPL-3.0",
    "created": "2026-05-19T22:09:13Z",
    "pushed": "2026-05-20T11:45:24Z"
-  },
-  {
-   "name": "clawdbot-cloudflare-worker-ai",
-   "description": "",
-   "url": "https://github.com/dikeckaan/clawdbot-cloudflare-worker-ai",
-   "homepage": "",
-   "language": "TypeScript",
-   "stars": 2,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-01-25T22:26:42Z",
-   "pushed": "2026-02-02T05:11:56Z"
-  },
-  {
-   "name": "Android-Full-Partition-Backup",
-   "description": "",
-   "url": "https://github.com/dikeckaan/Android-Full-Partition-Backup",
-   "homepage": "",
-   "language": "Batchfile",
-   "stars": 2,
-   "forks": 2,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2024-02-16T12:33:09Z",
-   "pushed": "2024-02-16T13:06:03Z"
   },
   {
    "name": "Kindle-Epub-Manager",
@@ -641,6 +641,54 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
+   "name": "pi5-fan-control-web",
+   "description": "Raspberry Pi 5 resmi aktif soğutucusu (PWM fan) için web paneli: sıcaklık eğrisi, otomatik/manuel mod, canlı grafik, 10 dil, CDN'siz çalışır.",
+   "url": "https://github.com/dikeckaan/pi5-fan-control-web",
+   "homepage": "",
+   "language": "Python",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2025-04-06T12:16:04Z",
+   "pushed": "2026-12-15T10:32:53Z"
+  },
+  {
+   "name": "keyflow-gallery",
+   "description": "Hazır KeyFlow akışları — pull request ile katkıya açık",
+   "url": "https://github.com/dikeckaan/keyflow-gallery",
+   "homepage": "",
+   "language": "Python",
+   "stars": 1,
+   "forks": 1,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-08-29T09:36:21Z",
+   "pushed": "2026-12-15T10:32:51Z"
+  },
+  {
+   "name": "mf910v-vless-setup",
+   "description": "Files and scripts to configure the ZTE MF910V with the VLESS protocol — Windows install, uninstall and config-update scripts, with bundled GeoIP/Geosite data.",
+   "url": "https://github.com/dikeckaan/mf910v-vless-setup",
+   "homepage": "",
+   "language": "Batchfile",
+   "stars": 1,
+   "forks": 2,
+   "issues": 2,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-3.0",
+   "created": "2024-12-02T17:30:55Z",
+   "pushed": "2026-12-15T10:32:40Z"
+  },
+  {
    "name": "dikeckaan",
    "description": "",
    "url": "https://github.com/dikeckaan/dikeckaan",
@@ -654,7 +702,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-13T19:12:34Z"
+   "pushed": "2026-12-14T21:04:35Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -670,7 +718,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-13T17:41:26Z"
+   "pushed": "2026-12-14T19:14:07Z"
   },
   {
    "name": "evren-army",
@@ -705,22 +753,6 @@
    "pushed": "2026-12-09T08:52:52Z"
   },
   {
-   "name": "keyflow-gallery",
-   "description": "Hazır KeyFlow akışları — pull request ile katkıya açık",
-   "url": "https://github.com/dikeckaan/keyflow-gallery",
-   "homepage": "",
-   "language": "Python",
-   "stars": 1,
-   "forks": 1,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-08-29T09:36:21Z",
-   "pushed": "2026-11-12T22:10:46Z"
-  },
-  {
    "name": "kindle-apps",
    "description": "Kindle (kindlehf) için e-ink dostu Türkçe uygulamalar: 2048, satranç, Wordle, hava durumu ve daha fazlası",
    "url": "https://github.com/dikeckaan/kindle-apps",
@@ -751,22 +783,6 @@
    "license": "",
    "created": "2026-10-18T08:23:32Z",
    "pushed": "2026-10-18T08:27:09Z"
-  },
-  {
-   "name": "pi5-fan-control-web",
-   "description": "",
-   "url": "https://github.com/dikeckaan/pi5-fan-control-web",
-   "homepage": "",
-   "language": "Python",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2025-04-06T12:16:04Z",
-   "pushed": "2026-10-17T09:21:43Z"
   },
   {
    "name": "Docker-NAS-Container-Creator",
@@ -895,22 +911,6 @@
    "license": "",
    "created": "2025-12-07T11:54:28Z",
    "pushed": "2025-12-07T12:02:04Z"
-  },
-  {
-   "name": "mf910v-vless-setup",
-   "description": "",
-   "url": "https://github.com/dikeckaan/mf910v-vless-setup",
-   "homepage": "",
-   "language": "Batchfile",
-   "stars": 1,
-   "forks": 2,
-   "issues": 2,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2024-12-02T17:30:55Z",
-   "pushed": "2025-05-19T13:23:43Z"
   },
   {
    "name": "suresim",
@@ -1276,6 +1276,86 @@
    "pushed": "2016-09-06T04:01:29Z"
   },
   {
+   "name": "jwtforge",
+   "description": "Offline, single-file JWT workbench — decode, inspect, verify and sign JSON Web Tokens entirely in the browser. No backend, no build step, no network requests.",
+   "url": "https://github.com/dikeckaan/jwtforge",
+   "homepage": "",
+   "language": "HTML",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-09-10T21:24:05Z",
+   "pushed": "2026-12-15T11:26:55Z"
+  },
+  {
+   "name": "turk-role-exporter",
+   "description": "Türkiye amatör telsiz röle verilerini cihaza özel CSV'ye çeviren web uygulaması — filtrele, haritada gör, telsizine yükle. Quansheng UV-K5 ve diğer cihazlar için hazır profil.",
+   "url": "https://github.com/dikeckaan/turk-role-exporter",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-03-16T21:08:34Z",
+   "pushed": "2026-12-15T11:26:54Z"
+  },
+  {
+   "name": "fnb58-web",
+   "description": "FNIRSI FNB58 USB test cihazı için tarayıcı tabanlı PC aracı (WebHID)",
+   "url": "https://github.com/dikeckaan/fnb58-web",
+   "homepage": "",
+   "language": "TypeScript",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-10-12T15:38:08Z",
+   "pushed": "2026-12-15T10:32:47Z"
+  },
+  {
+   "name": "ApigeeRateLimitCalculator",
+   "description": "Offline, single-file simulator for Apigee Spike Arrest, rate-limiting algorithms, multi-window quotas and scheduled peak traffic — runs entirely in the browser.",
+   "url": "https://github.com/dikeckaan/ApigeeRateLimitCalculator",
+   "homepage": "",
+   "language": "HTML",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-09-09T13:40:08Z",
+   "pushed": "2026-12-15T10:32:45Z"
+  },
+  {
+   "name": "pos-foto-makinesi",
+   "description": "Sunmi P2'yi AirPrint / IPP ağ yazıcısına çeviren uygulama: fotoğraf sayfası ve fiş oluşturucu",
+   "url": "https://github.com/dikeckaan/pos-foto-makinesi",
+   "homepage": "",
+   "language": "Kotlin",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-3.0",
+   "created": "2026-11-08T09:58:02Z",
+   "pushed": "2026-12-15T10:32:38Z"
+  },
+  {
    "name": "v50-simmode",
    "description": "Magisk module: web panel to switch SIM mode and network mode on the ZTE V50 5G hotspot",
    "url": "https://github.com/dikeckaan/v50-simmode",
@@ -1287,9 +1367,9 @@
    "fork": false,
    "archived": false,
    "topics": [],
-   "license": "",
+   "license": "GPL-3.0",
    "created": "2026-12-12T20:54:05Z",
-   "pushed": "2026-12-12T22:51:18Z"
+   "pushed": "2026-12-15T10:32:33Z"
   },
   {
    "name": "swagger-dark-ui",
@@ -1341,7 +1421,7 @@
    "language": "Shell",
    "stars": 0,
    "forks": 0,
-   "issues": 1,
+   "issues": 0,
    "fork": false,
    "archived": false,
    "topics": [],
@@ -1468,22 +1548,6 @@
    "pushed": "2026-11-11T09:09:44Z"
   },
   {
-   "name": "pos-foto-makinesi",
-   "description": "Sunmi P2'yi AirPrint / IPP ağ yazıcısına çeviren uygulama: fotoğraf sayfası ve fiş oluşturucu",
-   "url": "https://github.com/dikeckaan/pos-foto-makinesi",
-   "homepage": "",
-   "language": "Kotlin",
-   "stars": 0,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-11-08T09:58:02Z",
-   "pushed": "2026-11-08T10:00:38Z"
-  },
-  {
    "name": ".github",
    "description": "",
    "url": "https://github.com/dikeckaan/.github",
@@ -1530,22 +1594,6 @@
    "license": "",
    "created": "2026-10-14T20:28:11Z",
    "pushed": "2026-10-17T20:53:15Z"
-  },
-  {
-   "name": "fnb58-web",
-   "description": "FNIRSI FNB58 USB test cihazı için tarayıcı tabanlı PC aracı (WebHID)",
-   "url": "https://github.com/dikeckaan/fnb58-web",
-   "homepage": "",
-   "language": "TypeScript",
-   "stars": 0,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-10-12T15:38:08Z",
-   "pushed": "2026-10-12T15:41:55Z"
   },
   {
    "name": "claude-system-promt",
@@ -1612,22 +1660,6 @@
    "pushed": "2026-09-21T21:51:34Z"
   },
   {
-   "name": "jwtforge",
-   "description": "",
-   "url": "https://github.com/dikeckaan/jwtforge",
-   "homepage": "",
-   "language": "HTML",
-   "stars": 0,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-09-10T21:24:05Z",
-   "pushed": "2026-09-11T05:48:19Z"
-  },
-  {
    "name": "openapi.tools",
    "description": "The most comprehensive collection of quality OpenAPI tooling, curated by Phil Sturgeon and the team at APIs You Won't Hate.",
    "url": "https://github.com/dikeckaan/openapi.tools",
@@ -1642,22 +1674,6 @@
    "license": "MIT",
    "created": "2026-08-25T19:56:50Z",
    "pushed": "2026-09-11T05:40:25Z"
-  },
-  {
-   "name": "ApigeeRateLimitCalculator",
-   "description": "",
-   "url": "https://github.com/dikeckaan/ApigeeRateLimitCalculator",
-   "homepage": "",
-   "language": "HTML",
-   "stars": 0,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-09-09T13:40:08Z",
-   "pushed": "2026-09-09T21:44:16Z"
   },
   {
    "name": "awesome-rest",
@@ -1866,22 +1882,6 @@
    "license": "GPL-3.0",
    "created": "2026-05-19T18:02:34Z",
    "pushed": "2026-05-19T18:17:53Z"
-  },
-  {
-   "name": "turk-role-exporter",
-   "description": "",
-   "url": "https://github.com/dikeckaan/turk-role-exporter",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-03-16T21:08:34Z",
-   "pushed": "2026-04-25T14:12:28Z"
   },
   {
    "name": "rtl-sdr-web-control",

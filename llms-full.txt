@@ -2,19 +2,19 @@
 
 > Abdurrahman Kaan Dikeç (also written Kaan Dikeç or Kaan Dikec; GitHub: dikeckaan) is a computer engineer, developer and musician from Istanbul, Türkiye. Most of his work is close to the hardware: he created mu300-linux, which runs a full Ubuntu or OpenWrt next to Android on the ZTE F50, MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620), together with a flashing toolkit, a VPN module and a family of Magisk modules for those devices. He also builds native macOS apps (easy-vphone), Hackintosh EFIs, a Forza Horizon telemetry dashboard and networking / VPN tools. Almost all of it is open source on GitHub.
 
-Numbers as of 2026-12-14: 111 original public repositories (178 including forks), 1,387 stars and 472 forks on his own repositories, 103 GitHub followers.
+Numbers as of 2026-12-15: 111 original public repositories (178 including forks), 1,400 stars and 474 forks on his own repositories, 105 GitHub followers.
 
 ## Most-starred projects
 
-- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,125 stars)
+- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,137 stars)
 - [zte-f50-toolkit](https://github.com/dikeckaan/zte-f50-toolkit): ZTE F50 (5G MiFi) flashing toolkit — B09 downgrade, root, BL unlock, IMEI patch. Built on a custom spd_dump fork. (61 stars)
 - [mu300-linux-vpn](https://github.com/dikeckaan/mu300-linux-vpn): VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVPN profiles, as a module for Ubuntu and OpenWrt (25 stars)
 - [MacOS-Workflow-VNC](https://github.com/dikeckaan/MacOS-Workflow-VNC): A free macOS desktop over VNC in about five minutes, running on GitHub Actions runners with an ngrok tunnel. (16 stars)
 - [macjaro](https://github.com/dikeckaan/macjaro): MacOS theme for Manjaro Gnome or any Arch based Gnome (15 stars)
 - [easy-vphone](https://github.com/dikeckaan/easy-vphone): Native macOS GUI for vphone-cli with VM management and an integrated IPA library (14 stars)
 - [mu5358-linux](https://github.com/dikeckaan/mu5358-linux): OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control panel (website: https://kaandikec.com/mu5358-linux/) (14 stars)
-- [f50-magisk-modules](https://github.com/dikeckaan/f50-magisk-modules): Index of Magisk modules for ZTE F50 (rooted Android, Unisoc UMS9620). Each module auto-updates via updateJson; statusbot has /update command. (7 stars)
 - [internetmerge](https://github.com/dikeckaan/internetmerge): Bond multiple network links into faster total internet — cross-platform, Mac-first (Connectify Dispatcher style) (7 stars)
+- [f50-magisk-modules](https://github.com/dikeckaan/f50-magisk-modules): Index of Magisk modules for ZTE F50 (rooted Android, Unisoc UMS9620). Each module auto-updates via updateJson; statusbot has /update command. (7 stars)
 - [magisk-zte-f50-statusbot](https://github.com/dikeckaan/magisk-zte-f50-statusbot): Telegram bot for ZTE F50 (rooted Android): status, AT, shell, ZTE perf, IMEI/SMS, tailscale toggle, speedtest, /update via GitHub (6 stars)
 - [mf286r-telnet-openwrt-exploit](https://github.com/dikeckaan/mf286r-telnet-openwrt-exploit): This guide provides step-by-step instructions to enable Telnet access on the ZTE MF286R router with stock firmware. It also includes advanced options for flashing OpenWRT firmware and recovering the router via a serial connection. Proceed with caution, as some actions may result in bricking the device. (5 stars)
 - [OpenEUICC-5ber](https://github.com/dikeckaan/OpenEUICC-5ber): OpenEUICC build with 5ber eSIM support: a free, open-source Local Profile Assistant for Android. (5 stars)
@@ -46,16 +46,16 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - URL: https://github.com/dikeckaan/mu300-linux
 - Website: https://kaandikec.com/mu300-linux/
 - Description: Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
-- Language: C · Stars: 1125 · Forks: 181
+- Language: C · Stars: 1137 · Forks: 183
 - Topics: 5g, embedded-linux, linux, linux-kernel, openwrt, ubuntu, unisoc, zte
-- Created: 2026-09-16 · Last push: 2026-12-13
+- Created: 2026-09-16 · Last push: 2026-12-15
 
 #### zte-f50-toolkit
 - URL: https://github.com/dikeckaan/zte-f50-toolkit
 - Description: ZTE F50 (5G MiFi) flashing toolkit — B09 downgrade, root, BL unlock, IMEI patch. Built on a custom spd_dump fork.
-- Language: C · Stars: 61 · Forks: 13
+- Language: C · Stars: 61 · Forks: 13 · License: GPL-3.0
 - Topics: none
-- Created: 2026-05-21 · Last push: 2026-09-12
+- Created: 2026-05-21 · Last push: 2026-12-15
 
 #### mu300-linux-vpn
 - URL: https://github.com/dikeckaan/mu300-linux-vpn
@@ -89,9 +89,9 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 #### mf286r-telnet-openwrt-exploit
 - URL: https://github.com/dikeckaan/mf286r-telnet-openwrt-exploit
 - Description: This guide provides step-by-step instructions to enable Telnet access on the ZTE MF286R router with stock firmware. It also includes advanced options for flashing OpenWRT firmware and recovering the router via a serial connection. Proceed with caution, as some actions may result in bricking the device.
-- Language: PowerShell · Stars: 5 · Forks: 2
+- Language: PowerShell · Stars: 5 · Forks: 2 · License: CC-BY-4.0
 - Topics: firmware-update, networking-tools, openwrt-flashing, router-exploit, serial-recovery, telnet-enable, tftp64, zte-mf286r
-- Created: 2024-11-23 · Last push: 2024-11-23
+- Created: 2024-11-23 · Last push: 2026-12-15
 
 #### OpenEUICC-5ber
 - URL: https://github.com/dikeckaan/OpenEUICC-5ber
@@ -114,19 +114,19 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2026-05-19 · Last push: 2026-05-20
 
+#### dikec-control-panel
+- URL: https://github.com/dikeckaan/dikec-control-panel
+- Description: ZTE F50 için xray tabanlı VPN + web panel + Telegram bot + SMS merkezi (tek ortak backend)
+- Language: Shell · Stars: 4 · Forks: 0 · License: GPL-3.0
+- Topics: android, magisk, sms, telegram-bot, vpn, xray, zte-f50
+- Created: 2026-06-26 · Last push: 2026-12-15
+
 #### u30prov2ray
 - URL: https://github.com/dikeckaan/u30prov2ray
 - Description: v2ray client for a 240x240 round-screen Android watch (MU5358). Patched Xray-core keeps allowInsecure working. GPL-3.0, derived from v2rayNG.
 - Language: Kotlin · Stars: 4 · Forks: 0 · License: GPL-3.0
 - Topics: none
 - Created: 2026-08-02 · Last push: 2026-08-02
-
-#### dikec-control-panel
-- URL: https://github.com/dikeckaan/dikec-control-panel
-- Description: ZTE F50 için xray tabanlı VPN + web panel + Telegram bot + SMS merkezi (tek ortak backend)
-- Language: Shell · Stars: 4 · Forks: 0
-- Topics: android, magisk, sms, telegram-bot, vpn, xray, zte-f50
-- Created: 2026-06-26 · Last push: 2026-07-04
 
 #### magisk-zte-f50-lite-mem
 - URL: https://github.com/dikeckaan/magisk-zte-f50-lite-mem
@@ -145,9 +145,16 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 #### zte-u30-pro-launcher
 - URL: https://github.com/dikeckaan/zte-u30-pro-launcher
 - Description: ZTE MU5358 (U30 Pro) UFI router icin ozel launcher + Magisk modulu — 240x240 yuvarlak dokunmatik ekran, Kotlin/Canvas, Gradle'siz
-- Language: Kotlin · Stars: 3 · Forks: 0
+- Language: Kotlin · Stars: 3 · Forks: 0 · License: GPL-3.0
 - Topics: none
-- Created: 2026-09-08 · Last push: 2026-10-25
+- Created: 2026-09-08 · Last push: 2026-12-15
+
+#### magisk-zte-f50-wireless-adb-keeper
+- URL: https://github.com/dikeckaan/magisk-zte-f50-wireless-adb-keeper
+- Description: Forces wireless ADB on port 55555 every boot (avoids UFI conflict) — ZTE F50 Magisk module
+- Language: Shell · Stars: 3 · Forks: 0 · License: GPL-3.0
+- Topics: none
+- Created: 2026-05-18 · Last push: 2026-08-04
 
 #### magisk-zte-f50-sip-server
 - URL: https://github.com/dikeckaan/magisk-zte-f50-sip-server
@@ -156,6 +163,13 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2026-05-19 · Last push: 2026-05-20
 
+#### u30p-launcher
+- URL: https://github.com/dikeckaan/u30p-launcher
+- Description: Zero-dependency native launcher for the ZTE MU5358 (U30 Pro) round 240x240 screen. No Gradle, no AndroidX, 48 KB APK.
+- Language: Kotlin · Stars: 2 · Forks: 0 · License: GPL-3.0
+- Topics: none
+- Created: 2026-08-02 · Last push: 2026-12-15
+
 #### forza-horizon-6-telemetry-dashboard
 - URL: https://github.com/dikeckaan/forza-horizon-6-telemetry-dashboard
 - Website: https://kaandikec.com/forza-horizon-6-telemetry-dashboard/
@@ -163,20 +177,6 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Language: TypeScript · Stars: 2 · Forks: 0
 - Topics: android, capacitor, cross-platform, dashboard, data-out, electron, fh6, forza, forza-horizon, forza-horizon-5, forza-horizon-6, ios, lap-timer, racing, react, sim-racing, telemetry, telemetry-dashboard, threejs, udp
 - Created: 2026-09-27 · Last push: 2026-09-27
-
-#### u30p-launcher
-- URL: https://github.com/dikeckaan/u30p-launcher
-- Description: Zero-dependency native launcher for the ZTE MU5358 (U30 Pro) round 240x240 screen. No Gradle, no AndroidX, 48 KB APK.
-- Language: Kotlin · Stars: 2 · Forks: 0
-- Topics: none
-- Created: 2026-08-02 · Last push: 2026-08-04
-
-#### magisk-zte-f50-wireless-adb-keeper
-- URL: https://github.com/dikeckaan/magisk-zte-f50-wireless-adb-keeper
-- Description: Forces wireless ADB on port 55555 every boot (avoids UFI conflict) — ZTE F50 Magisk module
-- Language: Shell · Stars: 2 · Forks: 0 · License: GPL-3.0
-- Topics: none
-- Created: 2026-05-18 · Last push: 2026-08-04
 
 #### magisk-zte-f50-cloudflared-tunnel
 - URL: https://github.com/dikeckaan/magisk-zte-f50-cloudflared-tunnel
@@ -199,19 +199,19 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2023-11-13 · Last push: 2023-11-14
 
+#### mf910v-vless-setup
+- URL: https://github.com/dikeckaan/mf910v-vless-setup
+- Description: Files and scripts to configure the ZTE MF910V with the VLESS protocol — Windows install, uninstall and config-update scripts, with bundled GeoIP/Geosite data.
+- Language: Batchfile · Stars: 1 · Forks: 2 · License: GPL-3.0
+- Topics: none
+- Created: 2024-12-02 · Last push: 2026-12-15
+
 #### magisk-zte-f50-sip-bridge-app
 - URL: https://github.com/dikeckaan/magisk-zte-f50-sip-bridge-app
 - Description: F50SipBridge — the on-device Android app (com.f50.sip) that pairs with magisk-zte-f50-sip-server: holds the default SMS role, registers to the local sipserver as 'server', observes cellular calls via TelephonyCallback, and (in progress) provides a WebSocket audio bridge for two-way SIP-cellular voice.
 - Language: Java · Stars: 1 · Forks: 2
 - Topics: none
 - Created: 2026-05-20 · Last push: 2026-05-20
-
-#### mf910v-vless-setup
-- URL: https://github.com/dikeckaan/mf910v-vless-setup
-- Description: (none)
-- Language: Batchfile · Stars: 1 · Forks: 2
-- Topics: none
-- Created: 2024-12-02 · Last push: 2025-05-19
 
 #### magisk-zte-f50-vpn-gateway
 - URL: https://github.com/dikeckaan/magisk-zte-f50-vpn-gateway
@@ -258,9 +258,16 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 #### v50-simmode
 - URL: https://github.com/dikeckaan/v50-simmode
 - Description: Magisk module: web panel to switch SIM mode and network mode on the ZTE V50 5G hotspot
-- Language: Shell · Stars: 0 · Forks: 1
+- Language: Shell · Stars: 0 · Forks: 1 · License: GPL-3.0
 - Topics: none
-- Created: 2026-12-12 · Last push: 2026-12-12
+- Created: 2026-12-12 · Last push: 2026-12-15
+
+#### ApigeeRateLimitCalculator
+- URL: https://github.com/dikeckaan/ApigeeRateLimitCalculator
+- Description: Offline, single-file simulator for Apigee Spike Arrest, rate-limiting algorithms, multi-window quotas and scheduled peak traffic — runs entirely in the browser.
+- Language: HTML · Stars: 0 · Forks: 0 · License: MIT
+- Topics: none
+- Created: 2026-09-09 · Last push: 2026-12-15
 
 #### u30p-boot-video
 - URL: https://github.com/dikeckaan/u30p-boot-video
@@ -339,14 +346,14 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: Native macOS GUI for vphone-cli with VM management and an integrated IPA library
 - Language: Swift · Stars: 14 · Forks: 3
 - Topics: none
-- Created: 2026-09-16 · Last push: 2026-12-14
+- Created: 2026-09-16 · Last push: 2026-12-15
 
 #### internetmerge
 - URL: https://github.com/dikeckaan/internetmerge
 - Description: Bond multiple network links into faster total internet — cross-platform, Mac-first (Connectify Dispatcher style)
-- Language: Go · Stars: 7 · Forks: 1
+- Language: Go · Stars: 7 · Forks: 1 · License: Apache-2.0
 - Topics: none
-- Created: 2026-05-30 · Last push: 2026-06-09
+- Created: 2026-05-30 · Last push: 2026-12-15
 
 #### z590-tomahawk-wifi-hackintosh-efi
 - URL: https://github.com/dikeckaan/z590-tomahawk-wifi-hackintosh-efi
@@ -408,10 +415,10 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 
 #### Android-Full-Partition-Backup
 - URL: https://github.com/dikeckaan/Android-Full-Partition-Backup
-- Description: (none)
-- Language: Batchfile · Stars: 2 · Forks: 2
+- Description: Two batch scripts that list an Android device's partitions over ADB and back up the selected ones. Requires root or a custom recovery (TWRP, OrangeFox).
+- Language: Batchfile · Stars: 2 · Forks: 2 · License: GPL-3.0
 - Topics: none
-- Created: 2024-02-16 · Last push: 2024-02-16
+- Created: 2024-02-16 · Last push: 2026-12-15
 
 #### GSI-TO-FTP
 - URL: https://github.com/dikeckaan/GSI-TO-FTP
@@ -438,17 +445,24 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 
 #### flutter-sni-bughost-checker
 - URL: https://github.com/dikeckaan/flutter-sni-bughost-checker
-- Description: Flutter app that checks a list of hosts for working HTTPS / SNI and keeps the ones that pass.
-- Language: C++ · Stars: 3 · Forks: 2
+- Description: Flutter app that checks SNI/HTTPS reachability for a list of hosts — bulk verification, saved host lists, successful-host export, light/dark themes.
+- Language: C++ · Stars: 3 · Forks: 2 · License: MIT
 - Topics: none
-- Created: 2024-11-03 · Last push: 2025-05-10
+- Created: 2024-11-03 · Last push: 2026-12-15
 
 #### clawdbot-cloudflare-worker-ai
 - URL: https://github.com/dikeckaan/clawdbot-cloudflare-worker-ai
-- Description: (none)
-- Language: TypeScript · Stars: 2 · Forks: 0
+- Description: Cloudflare Workers AI proxy with OpenAI- and Ollama-compatible endpoints — SSE/NDJSON streaming, bearer-token auth, zero runtime deps beyond Hono.
+- Language: TypeScript · Stars: 2 · Forks: 0 · License: MIT
 - Topics: none
-- Created: 2026-01-25 · Last push: 2026-02-02
+- Created: 2026-01-25 · Last push: 2026-12-15
+
+#### jwtforge
+- URL: https://github.com/dikeckaan/jwtforge
+- Description: Offline, single-file JWT workbench — decode, inspect, verify and sign JSON Web Tokens entirely in the browser. No backend, no build step, no network requests.
+- Language: HTML · Stars: 0 · Forks: 0 · License: MIT
+- Topics: none
+- Created: 2026-09-10 · Last push: 2026-12-15
 
 #### DikecDPI
 - URL: https://github.com/dikeckaan/DikecDPI
@@ -491,9 +505,9 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 #### keyflow-gallery
 - URL: https://github.com/dikeckaan/keyflow-gallery
 - Description: Hazır KeyFlow akışları — pull request ile katkıya açık
-- Language: Python · Stars: 1 · Forks: 1
+- Language: Python · Stars: 1 · Forks: 1 · License: MIT
 - Topics: none
-- Created: 2026-08-29 · Last push: 2026-11-12
+- Created: 2026-08-29 · Last push: 2026-12-15
 
 #### flutter-on-gh-pages
 - URL: https://github.com/dikeckaan/flutter-on-gh-pages
@@ -502,19 +516,26 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2025-12-07 · Last push: 2025-12-07
 
+#### pi5-fan-control-web
+- URL: https://github.com/dikeckaan/pi5-fan-control-web
+- Description: Raspberry Pi 5 resmi aktif soğutucusu (PWM fan) için web paneli: sıcaklık eğrisi, otomatik/manuel mod, canlı grafik, 10 dil, CDN'siz çalışır.
+- Language: Python · Stars: 1 · Forks: 0 · License: MIT
+- Topics: none
+- Created: 2025-04-06 · Last push: 2026-12-15
+
 #### dikeckaan
 - URL: https://github.com/dikeckaan/dikeckaan
 - Description: (none)
 - Language: JavaScript · Stars: 1 · Forks: 0
 - Topics: none
-- Created: 2020-10-24 · Last push: 2026-12-13
+- Created: 2020-10-24 · Last push: 2026-12-14
 
 #### dikeckaan.github.io
 - URL: https://github.com/dikeckaan/dikeckaan.github.io
 - Description: my web site
 - Language: HTML · Stars: 1 · Forks: 0
 - Topics: none
-- Created: 2019-06-23 · Last push: 2026-12-13
+- Created: 2019-06-23 · Last push: 2026-12-14
 
 #### evren-army
 - URL: https://github.com/dikeckaan/evren-army
@@ -536,13 +557,6 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Language: C · Stars: 1 · Forks: 0 · License: GPL-3.0
 - Topics: none
 - Created: 2026-10-18 · Last push: 2026-10-24
-
-#### pi5-fan-control-web
-- URL: https://github.com/dikeckaan/pi5-fan-control-web
-- Description: (none)
-- Language: Python · Stars: 1 · Forks: 0
-- Topics: none
-- Created: 2025-04-06 · Last push: 2026-10-17
 
 #### Docker-NAS-Container-Creator
 - URL: https://github.com/dikeckaan/Docker-NAS-Container-Creator
@@ -635,6 +649,27 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2020-10-31 · Last push: 2020-11-01
 
+#### turk-role-exporter
+- URL: https://github.com/dikeckaan/turk-role-exporter
+- Description: Türkiye amatör telsiz röle verilerini cihaza özel CSV'ye çeviren web uygulaması — filtrele, haritada gör, telsizine yükle. Quansheng UV-K5 ve diğer cihazlar için hazır profil.
+- Language: JavaScript · Stars: 0 · Forks: 0 · License: MIT
+- Topics: none
+- Created: 2026-03-16 · Last push: 2026-12-15
+
+#### fnb58-web
+- URL: https://github.com/dikeckaan/fnb58-web
+- Description: FNIRSI FNB58 USB test cihazı için tarayıcı tabanlı PC aracı (WebHID)
+- Language: TypeScript · Stars: 0 · Forks: 0 · License: MIT
+- Topics: none
+- Created: 2026-10-12 · Last push: 2026-12-15
+
+#### pos-foto-makinesi
+- URL: https://github.com/dikeckaan/pos-foto-makinesi
+- Description: Sunmi P2'yi AirPrint / IPP ağ yazıcısına çeviren uygulama: fotoğraf sayfası ve fiş oluşturucu
+- Language: Kotlin · Stars: 0 · Forks: 0 · License: GPL-3.0
+- Topics: none
+- Created: 2026-11-08 · Last push: 2026-12-15
+
 #### swagger-dark-ui
 - URL: https://github.com/dikeckaan/swagger-dark-ui
 - Website: https://oasforge.dev
@@ -664,26 +699,12 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2026-11-19 · Last push: 2026-11-24
 
-#### pos-foto-makinesi
-- URL: https://github.com/dikeckaan/pos-foto-makinesi
-- Description: Sunmi P2'yi AirPrint / IPP ağ yazıcısına çeviren uygulama: fotoğraf sayfası ve fiş oluşturucu
-- Language: Kotlin · Stars: 0 · Forks: 0
-- Topics: none
-- Created: 2026-11-08 · Last push: 2026-11-08
-
 #### .github
 - URL: https://github.com/dikeckaan/.github
 - Description: (none)
 - Language: n/a · Stars: 0 · Forks: 0
 - Topics: none
 - Created: 2026-10-29 · Last push: 2026-10-29
-
-#### fnb58-web
-- URL: https://github.com/dikeckaan/fnb58-web
-- Description: FNIRSI FNB58 USB test cihazı için tarayıcı tabanlı PC aracı (WebHID)
-- Language: TypeScript · Stars: 0 · Forks: 0
-- Topics: none
-- Created: 2026-10-12 · Last push: 2026-10-12
 
 #### claude-system-promt
 - URL: https://github.com/dikeckaan/claude-system-promt
@@ -699,20 +720,6 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2026-09-30 · Last push: 2026-09-30
 
-#### jwtforge
-- URL: https://github.com/dikeckaan/jwtforge
-- Description: (none)
-- Language: HTML · Stars: 0 · Forks: 0
-- Topics: none
-- Created: 2026-09-10 · Last push: 2026-09-11
-
-#### ApigeeRateLimitCalculator
-- URL: https://github.com/dikeckaan/ApigeeRateLimitCalculator
-- Description: (none)
-- Language: HTML · Stars: 0 · Forks: 0
-- Topics: none
-- Created: 2026-09-09 · Last push: 2026-09-09
-
 #### orbyt-legal
 - URL: https://github.com/dikeckaan/orbyt-legal
 - Description: ORBYT: Galaxy Drift — privacy policy and legal pages
@@ -726,13 +733,6 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Language: TypeScript · Stars: 0 · Forks: 0 · License: GPL-3.0
 - Topics: none
 - Created: 2026-05-27 · Last push: 2026-05-30
-
-#### turk-role-exporter
-- URL: https://github.com/dikeckaan/turk-role-exporter
-- Description: (none)
-- Language: JavaScript · Stars: 0 · Forks: 0
-- Topics: none
-- Created: 2026-03-16 · Last push: 2026-04-25
 
 #### rtl-sdr-web-control
 - URL: https://github.com/dikeckaan/rtl-sdr-web-control
