@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:04:50.141Z",
+ "generated": "2026-12-16T14:22:57.323Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -17,8 +17,8 @@
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
    "stars": 1137,
-   "forks": 183,
-   "issues": 14,
+   "forks": 184,
+   "issues": 16,
    "fork": false,
    "archived": false,
    "topics": [
@@ -74,7 +74,7 @@
    "homepage": "",
    "language": "Shell",
    "stars": 16,
-   "forks": 191,
+   "forks": 190,
    "issues": 0,
    "fork": false,
    "archived": false,
@@ -82,6 +82,29 @@
    "license": "Apache-2.0",
    "created": "2021-05-26T10:14:23Z",
    "pushed": "2026-03-30T17:43:02Z"
+  },
+  {
+   "name": "mu5358-linux",
+   "description": "OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control panel",
+   "url": "https://github.com/dikeckaan/mu5358-linux",
+   "homepage": "https://kaandikec.com/mu5358-linux/",
+   "language": "C",
+   "stars": 15,
+   "forks": 2,
+   "issues": 4,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "5g-hotspot",
+    "openwrt",
+    "u30-pro",
+    "ums9632",
+    "unisoc",
+    "zte"
+   ],
+   "license": "",
+   "created": "2026-10-30T04:22:30Z",
+   "pushed": "2026-11-03T21:07:58Z"
   },
   {
    "name": "macjaro",
@@ -113,30 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-15T14:04:04Z"
-  },
-  {
-   "name": "mu5358-linux",
-   "description": "OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control panel",
-   "url": "https://github.com/dikeckaan/mu5358-linux",
-   "homepage": "https://kaandikec.com/mu5358-linux/",
-   "language": "C",
-   "stars": 14,
-   "forks": 2,
-   "issues": 4,
-   "fork": false,
-   "archived": false,
-   "topics": [
-    "5g-hotspot",
-    "openwrt",
-    "u30-pro",
-    "ums9632",
-    "unisoc",
-    "zte"
-   ],
-   "license": "",
-   "created": "2026-10-30T04:22:30Z",
-   "pushed": "2026-11-03T21:07:58Z"
+   "pushed": "2026-12-16T08:40:05Z"
   },
   {
    "name": "internetmerge",
@@ -641,6 +641,54 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
+   "name": "evren-army",
+   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
+   "url": "https://github.com/dikeckaan/evren-army",
+   "homepage": "",
+   "language": "Python",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-12-13T09:57:06Z",
+   "pushed": "2026-12-16T14:11:06Z"
+  },
+  {
+   "name": "dikeckaan",
+   "description": "",
+   "url": "https://github.com/dikeckaan/dikeckaan",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2020-10-24T21:55:41Z",
+   "pushed": "2026-12-16T00:29:17Z"
+  },
+  {
+   "name": "dikeckaan.github.io",
+   "description": "my web site",
+   "url": "https://github.com/dikeckaan/dikeckaan.github.io",
+   "homepage": "",
+   "language": "HTML",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2019-06-23T07:23:06Z",
+   "pushed": "2026-12-15T23:04:51Z"
+  },
+  {
    "name": "pi5-fan-control-web",
    "description": "Raspberry Pi 5 resmi aktif soğutucusu (PWM fan) için web paneli: sıcaklık eğrisi, otomatik/manuel mod, canlı grafik, 10 dil, CDN'siz çalışır.",
    "url": "https://github.com/dikeckaan/pi5-fan-control-web",
@@ -687,54 +735,6 @@
    "license": "GPL-3.0",
    "created": "2024-12-02T17:30:55Z",
    "pushed": "2026-12-15T10:32:40Z"
-  },
-  {
-   "name": "dikeckaan",
-   "description": "",
-   "url": "https://github.com/dikeckaan/dikeckaan",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-14T21:04:35Z"
-  },
-  {
-   "name": "dikeckaan.github.io",
-   "description": "my web site",
-   "url": "https://github.com/dikeckaan/dikeckaan.github.io",
-   "homepage": "",
-   "language": "HTML",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-14T19:14:07Z"
-  },
-  {
-   "name": "evren-army",
-   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
-   "url": "https://github.com/dikeckaan/evren-army",
-   "homepage": "",
-   "language": "Python",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "MIT",
-   "created": "2026-12-13T09:57:06Z",
-   "pushed": "2026-12-13T15:54:20Z"
   },
   {
    "name": "claude-qwen",
