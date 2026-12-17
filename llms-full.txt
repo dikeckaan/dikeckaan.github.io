@@ -2,13 +2,13 @@
 
 > Abdurrahman Kaan Dikeç (also written Kaan Dikeç or Kaan Dikec; GitHub: dikeckaan) is a computer engineer, developer and musician from Istanbul, Türkiye. Most of his work is close to the hardware: he created mu300-linux, which runs a full Ubuntu or OpenWrt next to Android on the ZTE F50, MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620), together with a flashing toolkit, a VPN module and a family of Magisk modules for those devices. He also builds native macOS apps (easy-vphone), Hackintosh EFIs, a Forza Horizon telemetry dashboard and networking / VPN tools. Almost all of it is open source on GitHub.
 
-Numbers as of 2026-12-16: 111 original public repositories (178 including forks), 1,401 stars and 474 forks on his own repositories, 105 GitHub followers.
+Numbers as of 2026-12-17: 112 original public repositories (179 including forks), 1,410 stars and 476 forks on his own repositories, 105 GitHub followers.
 
 ## Most-starred projects
 
-- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,137 stars)
+- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,145 stars)
 - [zte-f50-toolkit](https://github.com/dikeckaan/zte-f50-toolkit): ZTE F50 (5G MiFi) flashing toolkit — B09 downgrade, root, BL unlock, IMEI patch. Built on a custom spd_dump fork. (61 stars)
-- [mu300-linux-vpn](https://github.com/dikeckaan/mu300-linux-vpn): VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVPN profiles, as a module for Ubuntu and OpenWrt (25 stars)
+- [mu300-linux-vpn](https://github.com/dikeckaan/mu300-linux-vpn): VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVPN profiles, as a module for Ubuntu and OpenWrt (26 stars)
 - [MacOS-Workflow-VNC](https://github.com/dikeckaan/MacOS-Workflow-VNC): A free macOS desktop over VNC in about five minutes, running on GitHub Actions runners with an ngrok tunnel. (16 stars)
 - [mu5358-linux](https://github.com/dikeckaan/mu5358-linux): OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control panel (website: https://kaandikec.com/mu5358-linux/) (15 stars)
 - [macjaro](https://github.com/dikeckaan/macjaro): MacOS theme for Manjaro Gnome or any Arch based Gnome (15 stars)
@@ -46,7 +46,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - URL: https://github.com/dikeckaan/mu300-linux
 - Website: https://kaandikec.com/mu300-linux/
 - Description: Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
-- Language: C · Stars: 1137 · Forks: 184
+- Language: C · Stars: 1145 · Forks: 186
 - Topics: 5g, embedded-linux, linux, linux-kernel, openwrt, ubuntu, unisoc, zte
 - Created: 2026-09-16 · Last push: 2026-12-15
 
@@ -60,7 +60,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 #### mu300-linux-vpn
 - URL: https://github.com/dikeckaan/mu300-linux-vpn
 - Description: VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVPN profiles, as a module for Ubuntu and OpenWrt
-- Language: Python · Stars: 25 · Forks: 2
+- Language: Python · Stars: 26 · Forks: 2
 - Topics: none
 - Created: 2026-10-09 · Last push: 2026-12-08
 
@@ -346,7 +346,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: Native macOS GUI for vphone-cli with VM management and an integrated IPA library
 - Language: Swift · Stars: 14 · Forks: 3
 - Topics: none
-- Created: 2026-09-16 · Last push: 2026-12-16
+- Created: 2026-09-16 · Last push: 2026-12-17
 
 #### internetmerge
 - URL: https://github.com/dikeckaan/internetmerge
@@ -516,13 +516,6 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2025-12-07 · Last push: 2025-12-07
 
-#### evren-army
-- URL: https://github.com/dikeckaan/evren-army
-- Description: EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)
-- Language: Python · Stars: 1 · Forks: 0 · License: MIT
-- Topics: none
-- Created: 2026-12-13 · Last push: 2026-12-16
-
 #### dikeckaan
 - URL: https://github.com/dikeckaan/dikeckaan
 - Description: (none)
@@ -535,7 +528,14 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: my web site
 - Language: HTML · Stars: 1 · Forks: 0
 - Topics: none
-- Created: 2019-06-23 · Last push: 2026-12-15
+- Created: 2019-06-23 · Last push: 2026-12-16
+
+#### evren-army
+- URL: https://github.com/dikeckaan/evren-army
+- Description: EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)
+- Language: Python · Stars: 1 · Forks: 0 · License: MIT
+- Topics: none
+- Created: 2026-12-13 · Last push: 2026-12-16
 
 #### pi5-fan-control-web
 - URL: https://github.com/dikeckaan/pi5-fan-control-web
@@ -648,6 +648,13 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Language: n/a · Stars: 0 · Forks: 1
 - Topics: none
 - Created: 2020-10-31 · Last push: 2020-11-01
+
+#### bilgi-yarismasi
+- URL: https://github.com/dikeckaan/bilgi-yarismasi
+- Description: Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kurulabilir PWA
+- Language: Python · Stars: 0 · Forks: 0
+- Topics: none
+- Created: 2026-12-16 · Last push: 2026-12-17
 
 #### turk-role-exporter
 - URL: https://github.com/dikeckaan/turk-role-exporter

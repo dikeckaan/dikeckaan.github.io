@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:22:57.323Z",
+ "generated": "2026-12-17T09:49:45.497Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -7,7 +7,7 @@
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
   "followers": 105,
-  "public_repos": 178
+  "public_repos": 179
  },
  "repos": [
   {
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1137,
-   "forks": 184,
-   "issues": 16,
+   "stars": 1145,
+   "forks": 186,
+   "issues": 31,
    "fork": false,
    "archived": false,
    "topics": [
@@ -57,7 +57,7 @@
    "url": "https://github.com/dikeckaan/mu300-linux-vpn",
    "homepage": "",
    "language": "Python",
-   "stars": 25,
+   "stars": 26,
    "forks": 2,
    "issues": 3,
    "fork": false,
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-16T08:40:05Z"
+   "pushed": "2026-12-17T06:01:35Z"
   },
   {
    "name": "internetmerge",
@@ -641,22 +641,6 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
-   "name": "evren-army",
-   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
-   "url": "https://github.com/dikeckaan/evren-army",
-   "homepage": "",
-   "language": "Python",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "MIT",
-   "created": "2026-12-13T09:57:06Z",
-   "pushed": "2026-12-16T14:11:06Z"
-  },
-  {
    "name": "dikeckaan",
    "description": "",
    "url": "https://github.com/dikeckaan/dikeckaan",
@@ -670,7 +654,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-16T00:29:17Z"
+   "pushed": "2026-12-16T15:28:37Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -686,7 +670,23 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-15T23:04:51Z"
+   "pushed": "2026-12-16T14:22:58Z"
+  },
+  {
+   "name": "evren-army",
+   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
+   "url": "https://github.com/dikeckaan/evren-army",
+   "homepage": "",
+   "language": "Python",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-12-13T09:57:06Z",
+   "pushed": "2026-12-16T14:11:06Z"
   },
   {
    "name": "pi5-fan-control-web",
@@ -1274,6 +1274,22 @@
    "license": "MIT",
    "created": "2017-11-22T17:47:13Z",
    "pushed": "2016-09-06T04:01:29Z"
+  },
+  {
+   "name": "bilgi-yarismasi",
+   "description": "Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kurulabilir PWA",
+   "url": "https://github.com/dikeckaan/bilgi-yarismasi",
+   "homepage": "",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2026-12-16T16:51:50Z",
+   "pushed": "2026-12-17T09:46:51Z"
   },
   {
    "name": "jwtforge",
