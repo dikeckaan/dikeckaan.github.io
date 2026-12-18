@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T09:49:45.497Z",
+ "generated": "2026-12-18T09:36:07.000Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
   "bio": "Computer Engineer, linux lover. Developer",
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
-  "followers": 105,
-  "public_repos": 179
+  "followers": 104,
+  "public_repos": 180
  },
  "repos": [
   {
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1145,
-   "forks": 186,
-   "issues": 31,
+   "stars": 1150,
+   "forks": 187,
+   "issues": 32,
    "fork": false,
    "archived": false,
    "topics": [
@@ -68,28 +68,12 @@
    "pushed": "2026-12-08T22:04:33Z"
   },
   {
-   "name": "MacOS-Workflow-VNC",
-   "description": "A free macOS desktop over VNC in about five minutes, running on GitHub Actions runners with an ngrok tunnel.",
-   "url": "https://github.com/dikeckaan/MacOS-Workflow-VNC",
-   "homepage": "",
-   "language": "Shell",
-   "stars": 16,
-   "forks": 190,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "Apache-2.0",
-   "created": "2021-05-26T10:14:23Z",
-   "pushed": "2026-03-30T17:43:02Z"
-  },
-  {
    "name": "mu5358-linux",
    "description": "OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control panel",
    "url": "https://github.com/dikeckaan/mu5358-linux",
    "homepage": "https://kaandikec.com/mu5358-linux/",
    "language": "C",
-   "stars": 15,
+   "stars": 16,
    "forks": 2,
    "issues": 4,
    "fork": false,
@@ -105,6 +89,22 @@
    "license": "",
    "created": "2026-10-30T04:22:30Z",
    "pushed": "2026-11-03T21:07:58Z"
+  },
+  {
+   "name": "MacOS-Workflow-VNC",
+   "description": "A free macOS desktop over VNC in about five minutes, running on GitHub Actions runners with an ngrok tunnel.",
+   "url": "https://github.com/dikeckaan/MacOS-Workflow-VNC",
+   "homepage": "",
+   "language": "Shell",
+   "stars": 16,
+   "forks": 190,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "Apache-2.0",
+   "created": "2021-05-26T10:14:23Z",
+   "pushed": "2026-03-30T17:43:02Z"
   },
   {
    "name": "macjaro",
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-17T06:01:35Z"
+   "pushed": "2026-12-18T05:32:39Z"
   },
   {
    "name": "internetmerge",
@@ -641,6 +641,22 @@
    "pushed": "2020-09-15T08:44:04Z"
   },
   {
+   "name": "evren-army",
+   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
+   "url": "https://github.com/dikeckaan/evren-army",
+   "homepage": "",
+   "language": "Python",
+   "stars": 1,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-12-13T09:57:06Z",
+   "pushed": "2026-12-17T12:49:21Z"
+  },
+  {
    "name": "dikeckaan",
    "description": "",
    "url": "https://github.com/dikeckaan/dikeckaan",
@@ -654,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-16T15:28:37Z"
+   "pushed": "2026-12-17T11:02:11Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -670,23 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-16T14:22:58Z"
-  },
-  {
-   "name": "evren-army",
-   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
-   "url": "https://github.com/dikeckaan/evren-army",
-   "homepage": "",
-   "language": "Python",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "MIT",
-   "created": "2026-12-13T09:57:06Z",
-   "pushed": "2026-12-16T14:11:06Z"
+   "pushed": "2026-12-17T09:49:46Z"
   },
   {
    "name": "pi5-fan-control-web",
@@ -1276,6 +1276,22 @@
    "pushed": "2016-09-06T04:01:29Z"
   },
   {
+   "name": "simit-savaslari",
+   "description": "Boğaz'da geçen 2B tarayıcı aksiyon oyunu",
+   "url": "https://github.com/dikeckaan/simit-savaslari",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2026-12-17T14:33:48Z",
+   "pushed": "2026-12-17T22:06:35Z"
+  },
+  {
    "name": "bilgi-yarismasi",
    "description": "Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kurulabilir PWA",
    "url": "https://github.com/dikeckaan/bilgi-yarismasi",
@@ -1289,7 +1305,7 @@
    "topics": [],
    "license": "",
    "created": "2026-12-16T16:51:50Z",
-   "pushed": "2026-12-17T09:46:51Z"
+   "pushed": "2026-12-17T13:30:12Z"
   },
   {
    "name": "jwtforge",
