@@ -2,11 +2,11 @@
 
 > Abdurrahman Kaan Dikeç (also written Kaan Dikeç or Kaan Dikec; GitHub: dikeckaan) is a computer engineer, developer and musician from Istanbul, Türkiye. Most of his work is close to the hardware: he created mu300-linux, which runs a full Ubuntu or OpenWrt next to Android on the ZTE F50, MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620), together with a flashing toolkit, a VPN module and a family of Magisk modules for those devices. He also builds native macOS apps (easy-vphone), Hackintosh EFIs, a Forza Horizon telemetry dashboard and networking / VPN tools. Almost all of it is open source on GitHub.
 
-Numbers as of 2026-12-18: 113 original public repositories (180 including forks), 1,416 stars and 477 forks on his own repositories, 104 GitHub followers.
+Numbers as of 2026-12-19: 113 original public repositories (180 including forks), 1,421 stars and 477 forks on his own repositories, 104 GitHub followers.
 
 ## Most-starred projects
 
-- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,150 stars)
+- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,154 stars)
 - [zte-f50-toolkit](https://github.com/dikeckaan/zte-f50-toolkit): ZTE F50 (5G MiFi) flashing toolkit — B09 downgrade, root, BL unlock, IMEI patch. Built on a custom spd_dump fork. (61 stars)
 - [mu300-linux-vpn](https://github.com/dikeckaan/mu300-linux-vpn): VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVPN profiles, as a module for Ubuntu and OpenWrt (26 stars)
 - [MacOS-Workflow-VNC](https://github.com/dikeckaan/MacOS-Workflow-VNC): A free macOS desktop over VNC in about five minutes, running on GitHub Actions runners with an ngrok tunnel. (16 stars)
@@ -46,7 +46,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - URL: https://github.com/dikeckaan/mu300-linux
 - Website: https://kaandikec.com/mu300-linux/
 - Description: Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
-- Language: C · Stars: 1150 · Forks: 187
+- Language: C · Stars: 1154 · Forks: 187
 - Topics: 5g, embedded-linux, linux, linux-kernel, openwrt, ubuntu, unisoc, zte
 - Created: 2026-09-16 · Last push: 2026-12-15
 
@@ -267,7 +267,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: Boğaz'da geçen 2B tarayıcı aksiyon oyunu
 - Language: JavaScript · Stars: 0 · Forks: 0
 - Topics: none
-- Created: 2026-12-17 · Last push: 2026-12-17
+- Created: 2026-12-17 · Last push: 2026-12-19
 
 #### ApigeeRateLimitCalculator
 - URL: https://github.com/dikeckaan/ApigeeRateLimitCalculator
@@ -353,7 +353,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: Native macOS GUI for vphone-cli with VM management and an integrated IPA library
 - Language: Swift · Stars: 14 · Forks: 3
 - Topics: none
-- Created: 2026-09-16 · Last push: 2026-12-18
+- Created: 2026-09-16 · Last push: 2026-12-19
 
 #### internetmerge
 - URL: https://github.com/dikeckaan/internetmerge
@@ -509,6 +509,13 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 
 ### More projects
 
+#### claude-qwen
+- URL: https://github.com/dikeckaan/claude-qwen
+- Description: Run Claude Code with a local Qwen3.8-27B (or any GGUF) model via llama.cpp on Apple Silicon
+- Language: Python · Stars: 2 · Forks: 0
+- Topics: none
+- Created: 2026-11-08 · Last push: 2026-12-09
+
 #### keyflow-gallery
 - URL: https://github.com/dikeckaan/keyflow-gallery
 - Description: Hazır KeyFlow akışları — pull request ile katkıya açık
@@ -523,6 +530,20 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2025-12-07 · Last push: 2025-12-07
 
+#### dikeckaan
+- URL: https://github.com/dikeckaan/dikeckaan
+- Description: (none)
+- Language: JavaScript · Stars: 1 · Forks: 0
+- Topics: none
+- Created: 2020-10-24 · Last push: 2026-12-18
+
+#### dikeckaan.github.io
+- URL: https://github.com/dikeckaan/dikeckaan.github.io
+- Description: my web site
+- Language: HTML · Stars: 1 · Forks: 0
+- Topics: none
+- Created: 2019-06-23 · Last push: 2026-12-18
+
 #### evren-army
 - URL: https://github.com/dikeckaan/evren-army
 - Description: EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)
@@ -530,33 +551,12 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2026-12-13 · Last push: 2026-12-17
 
-#### dikeckaan
-- URL: https://github.com/dikeckaan/dikeckaan
-- Description: (none)
-- Language: JavaScript · Stars: 1 · Forks: 0
-- Topics: none
-- Created: 2020-10-24 · Last push: 2026-12-17
-
-#### dikeckaan.github.io
-- URL: https://github.com/dikeckaan/dikeckaan.github.io
-- Description: my web site
-- Language: HTML · Stars: 1 · Forks: 0
-- Topics: none
-- Created: 2019-06-23 · Last push: 2026-12-17
-
 #### pi5-fan-control-web
 - URL: https://github.com/dikeckaan/pi5-fan-control-web
 - Description: Raspberry Pi 5 resmi aktif soğutucusu (PWM fan) için web paneli: sıcaklık eğrisi, otomatik/manuel mod, canlı grafik, 10 dil, CDN'siz çalışır.
 - Language: Python · Stars: 1 · Forks: 0 · License: MIT
 - Topics: none
 - Created: 2025-04-06 · Last push: 2026-12-15
-
-#### claude-qwen
-- URL: https://github.com/dikeckaan/claude-qwen
-- Description: Run Claude Code with a local Qwen3.8-27B (or any GGUF) model via llama.cpp on Apple Silicon
-- Language: Python · Stars: 1 · Forks: 0
-- Topics: none
-- Created: 2026-11-08 · Last push: 2026-12-09
 
 #### kindle-apps
 - URL: https://github.com/dikeckaan/kindle-apps
@@ -661,7 +661,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kurulabilir PWA
 - Language: Python · Stars: 0 · Forks: 0
 - Topics: none
-- Created: 2026-12-16 · Last push: 2026-12-17
+- Created: 2026-12-16 · Last push: 2026-12-19
 
 #### turk-role-exporter
 - URL: https://github.com/dikeckaan/turk-role-exporter
