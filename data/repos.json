@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T09:12:37.320Z",
+ "generated": "2026-12-20T09:22:29.158Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
   "bio": "Computer Engineer, linux lover. Developer",
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
-  "followers": 104,
+  "followers": 105,
   "public_repos": 180
  },
  "repos": [
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1154,
-   "forks": 187,
-   "issues": 32,
+   "stars": 1160,
+   "forks": 188,
+   "issues": 28,
    "fork": false,
    "archived": false,
    "topics": [
@@ -33,7 +33,7 @@
    ],
    "license": "",
    "created": "2026-09-16T18:51:14Z",
-   "pushed": "2026-12-15T15:00:04Z"
+   "pushed": "2026-12-19T20:00:16Z"
   },
   {
    "name": "zte-f50-toolkit",
@@ -59,7 +59,7 @@
    "language": "Python",
    "stars": 26,
    "forks": 2,
-   "issues": 3,
+   "issues": 2,
    "fork": false,
    "archived": false,
    "topics": [],
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-19T05:24:09Z"
+   "pushed": "2026-12-20T05:14:10Z"
   },
   {
    "name": "internetmerge",
@@ -228,6 +228,22 @@
    "pushed": "2025-01-19T22:28:30Z"
   },
   {
+   "name": "mu300-linux-mirror",
+   "description": "Release files of dikeckaan/mu300-linux in parts, for the web installer (written by its release workflow; nothing to see here: use the main repository)",
+   "url": "https://github.com/dikeckaan/mu300-linux-mirror",
+   "homepage": "",
+   "language": "",
+   "stars": 4,
+   "forks": 2,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2026-10-13T10:50:43Z",
+   "pushed": "2026-12-19T17:56:33Z"
+  },
+  {
    "name": "dikec-control-panel",
    "description": "ZTE F50 için xray tabanlı VPN + web panel + Telegram bot + SMS merkezi (tek ortak backend)",
    "url": "https://github.com/dikeckaan/dikec-control-panel",
@@ -250,22 +266,6 @@
    "license": "GPL-3.0",
    "created": "2026-06-26T20:56:05Z",
    "pushed": "2026-12-15T10:32:32Z"
-  },
-  {
-   "name": "mu300-linux-mirror",
-   "description": "Release files of dikeckaan/mu300-linux in parts, for the web installer (written by its release workflow; nothing to see here: use the main repository)",
-   "url": "https://github.com/dikeckaan/mu300-linux-mirror",
-   "homepage": "",
-   "language": "",
-   "stars": 4,
-   "forks": 2,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-10-13T10:50:43Z",
-   "pushed": "2026-12-13T12:55:51Z"
   },
   {
    "name": "u30prov2ray",
@@ -670,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-18T10:38:19Z"
+   "pushed": "2026-12-19T10:08:21Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -686,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-18T09:36:08Z"
+   "pushed": "2026-12-19T09:12:38Z"
   },
   {
    "name": "evren-army",
@@ -1289,7 +1289,7 @@
    "topics": [],
    "license": "",
    "created": "2026-12-17T14:33:48Z",
-   "pushed": "2026-12-19T06:02:51Z"
+   "pushed": "2026-12-19T12:22:17Z"
   },
   {
    "name": "bilgi-yarismasi",
