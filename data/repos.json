@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T09:22:29.158Z",
+ "generated": "2026-12-21T10:33:57.906Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
   "bio": "Computer Engineer, linux lover. Developer",
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
-  "followers": 105,
-  "public_repos": 180
+  "followers": 106,
+  "public_repos": 179
  },
  "repos": [
   {
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1160,
-   "forks": 188,
-   "issues": 28,
+   "stars": 1166,
+   "forks": 192,
+   "issues": 31,
    "fork": false,
    "archived": false,
    "topics": [
@@ -33,7 +33,7 @@
    ],
    "license": "",
    "created": "2026-09-16T18:51:14Z",
-   "pushed": "2026-12-19T20:00:16Z"
+   "pushed": "2026-12-21T00:30:35Z"
   },
   {
    "name": "zte-f50-toolkit",
@@ -73,7 +73,7 @@
    "url": "https://github.com/dikeckaan/mu5358-linux",
    "homepage": "https://kaandikec.com/mu5358-linux/",
    "language": "C",
-   "stars": 16,
+   "stars": 17,
    "forks": 2,
    "issues": 4,
    "fork": false,
@@ -97,7 +97,7 @@
    "homepage": "",
    "language": "Shell",
    "stars": 16,
-   "forks": 190,
+   "forks": 191,
    "issues": 0,
    "fork": false,
    "archived": false,
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-20T05:14:10Z"
+   "pushed": "2026-12-21T05:50:22Z"
   },
   {
    "name": "internetmerge",
@@ -241,7 +241,7 @@
    "topics": [],
    "license": "",
    "created": "2026-10-13T10:50:43Z",
-   "pushed": "2026-12-19T17:56:33Z"
+   "pushed": "2026-12-21T00:37:00Z"
   },
   {
    "name": "dikec-control-panel",
@@ -670,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-19T10:08:21Z"
+   "pushed": "2026-12-20T10:14:22Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -686,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-19T09:12:38Z"
+   "pushed": "2026-12-20T09:22:30Z"
   },
   {
    "name": "evren-army",
@@ -753,6 +753,22 @@
    "pushed": "2026-12-15T10:32:40Z"
   },
   {
+   "name": "nord-linux",
+   "description": "Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.",
+   "url": "https://github.com/dikeckaan/nord-linux",
+   "homepage": "",
+   "language": "Shell",
+   "stars": 1,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-2.0",
+   "created": "2026-12-02T13:51:57Z",
+   "pushed": "2026-12-04T06:39:05Z"
+  },
+  {
    "name": "kindle-apps",
    "description": "Kindle (kindlehf) için e-ink dostu Türkçe uygulamalar: 2048, satranç, Wordle, hava durumu ve daha fazlası",
    "url": "https://github.com/dikeckaan/kindle-apps",
@@ -767,22 +783,6 @@
    "license": "GPL-3.0",
    "created": "2026-10-18T07:39:12Z",
    "pushed": "2026-10-24T03:36:22Z"
-  },
-  {
-   "name": "mu300-audio-firmware",
-   "description": "",
-   "url": "https://github.com/dikeckaan/mu300-audio-firmware",
-   "homepage": "",
-   "language": "",
-   "stars": 1,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-10-18T08:23:32Z",
-   "pushed": "2026-10-18T08:27:09Z"
   },
   {
    "name": "Docker-NAS-Container-Creator",
@@ -1276,6 +1276,22 @@
    "pushed": "2016-09-06T04:01:29Z"
   },
   {
+   "name": "rtl-sdr-web-control",
+   "description": "",
+   "url": "https://github.com/dikeckaan/rtl-sdr-web-control",
+   "homepage": "",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2026-03-24T21:56:42Z",
+   "pushed": "2026-12-20T15:42:31Z"
+  },
+  {
    "name": "simit-savaslari",
    "description": "Boğaz'da geçen 2B tarayıcı aksiyon oyunu",
    "url": "https://github.com/dikeckaan/simit-savaslari",
@@ -1444,22 +1460,6 @@
    "license": "MIT",
    "created": "2026-11-08T13:31:28Z",
    "pushed": "2026-12-09T08:53:02Z"
-  },
-  {
-   "name": "nord-linux",
-   "description": "Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.",
-   "url": "https://github.com/dikeckaan/nord-linux",
-   "homepage": "",
-   "language": "Shell",
-   "stars": 0,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "GPL-2.0",
-   "created": "2026-12-02T13:51:57Z",
-   "pushed": "2026-12-04T06:39:05Z"
   },
   {
    "name": "oneplus-nord-latest-ota-flasher",
@@ -1914,22 +1914,6 @@
    "license": "GPL-3.0",
    "created": "2026-05-19T18:02:34Z",
    "pushed": "2026-05-19T18:17:53Z"
-  },
-  {
-   "name": "rtl-sdr-web-control",
-   "description": "",
-   "url": "https://github.com/dikeckaan/rtl-sdr-web-control",
-   "homepage": "",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-03-24T21:56:42Z",
-   "pushed": "2026-04-05T21:22:13Z"
   },
   {
    "name": "eSim-Generator",

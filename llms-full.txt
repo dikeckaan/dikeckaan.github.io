@@ -2,15 +2,15 @@
 
 > Abdurrahman Kaan Dikeç (also written Kaan Dikeç or Kaan Dikec; GitHub: dikeckaan) is a computer engineer, developer and musician from Istanbul, Türkiye. Most of his work is close to the hardware: he created mu300-linux, which runs a full Ubuntu or OpenWrt next to Android on the ZTE F50, MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620), together with a flashing toolkit, a VPN module and a family of Magisk modules for those devices. He also builds native macOS apps (easy-vphone), Hackintosh EFIs, a Forza Horizon telemetry dashboard and networking / VPN tools. Almost all of it is open source on GitHub.
 
-Numbers as of 2026-12-20: 113 original public repositories (180 including forks), 1,427 stars and 478 forks on his own repositories, 105 GitHub followers.
+Numbers as of 2026-12-21: 112 original public repositories (179 including forks), 1,434 stars and 483 forks on his own repositories, 106 GitHub followers.
 
 ## Most-starred projects
 
-- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,160 stars)
+- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,166 stars)
 - [zte-f50-toolkit](https://github.com/dikeckaan/zte-f50-toolkit): ZTE F50 (5G MiFi) flashing toolkit — B09 downgrade, root, BL unlock, IMEI patch. Built on a custom spd_dump fork. (61 stars)
 - [mu300-linux-vpn](https://github.com/dikeckaan/mu300-linux-vpn): VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVPN profiles, as a module for Ubuntu and OpenWrt (26 stars)
+- [mu5358-linux](https://github.com/dikeckaan/mu5358-linux): OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control panel (website: https://kaandikec.com/mu5358-linux/) (17 stars)
 - [MacOS-Workflow-VNC](https://github.com/dikeckaan/MacOS-Workflow-VNC): A free macOS desktop over VNC in about five minutes, running on GitHub Actions runners with an ngrok tunnel. (16 stars)
-- [mu5358-linux](https://github.com/dikeckaan/mu5358-linux): OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control panel (website: https://kaandikec.com/mu5358-linux/) (16 stars)
 - [macjaro](https://github.com/dikeckaan/macjaro): MacOS theme for Manjaro Gnome or any Arch based Gnome (15 stars)
 - [easy-vphone](https://github.com/dikeckaan/easy-vphone): Native macOS GUI for vphone-cli with VM management and an integrated IPA library (14 stars)
 - [internetmerge](https://github.com/dikeckaan/internetmerge): Bond multiple network links into faster total internet — cross-platform, Mac-first (Connectify Dispatcher style) (7 stars)
@@ -46,9 +46,9 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - URL: https://github.com/dikeckaan/mu300-linux
 - Website: https://kaandikec.com/mu300-linux/
 - Description: Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
-- Language: C · Stars: 1160 · Forks: 188
+- Language: C · Stars: 1166 · Forks: 192
 - Topics: 5g, embedded-linux, linux, linux-kernel, openwrt, ubuntu, unisoc, zte
-- Created: 2026-09-16 · Last push: 2026-12-19
+- Created: 2026-09-16 · Last push: 2026-12-21
 
 #### zte-f50-toolkit
 - URL: https://github.com/dikeckaan/zte-f50-toolkit
@@ -68,7 +68,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - URL: https://github.com/dikeckaan/mu5358-linux
 - Website: https://kaandikec.com/mu5358-linux/
 - Description: OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control panel
-- Language: C · Stars: 16 · Forks: 2
+- Language: C · Stars: 17 · Forks: 2
 - Topics: 5g-hotspot, openwrt, u30-pro, ums9632, unisoc, zte
 - Created: 2026-10-30 · Last push: 2026-11-03
 
@@ -105,7 +105,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: Release files of dikeckaan/mu300-linux in parts, for the web installer (written by its release workflow; nothing to see here: use the main repository)
 - Language: n/a · Stars: 4 · Forks: 2
 - Topics: none
-- Created: 2026-10-13 · Last push: 2026-12-19
+- Created: 2026-10-13 · Last push: 2026-12-21
 
 #### magisk-zte-f50-ims-voice-fix
 - URL: https://github.com/dikeckaan/magisk-zte-f50-ims-voice-fix
@@ -220,13 +220,6 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2026-05-20 · Last push: 2026-05-20
 
-#### mu300-audio-firmware
-- URL: https://github.com/dikeckaan/mu300-audio-firmware
-- Description: (none)
-- Language: n/a · Stars: 1 · Forks: 0
-- Topics: none
-- Created: 2026-10-18 · Last push: 2026-10-18
-
 #### magisk-zte-f50-tailscale-control
 - URL: https://github.com/dikeckaan/magisk-zte-f50-tailscale-control
 - Description: Tailscale 1.98.2 (arm64) Magisk module: toggle from statusbot, adaptive routing, doesn't touch existing VPN
@@ -337,7 +330,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 #### MacOS-Workflow-VNC
 - URL: https://github.com/dikeckaan/MacOS-Workflow-VNC
 - Description: A free macOS desktop over VNC in about five minutes, running on GitHub Actions runners with an ngrok tunnel.
-- Language: Shell · Stars: 16 · Forks: 190 · License: Apache-2.0
+- Language: Shell · Stars: 16 · Forks: 191 · License: Apache-2.0
 - Topics: none
 - Created: 2021-05-26 · Last push: 2026-03-30
 
@@ -353,7 +346,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: Native macOS GUI for vphone-cli with VM management and an integrated IPA library
 - Language: Swift · Stars: 14 · Forks: 3
 - Topics: none
-- Created: 2026-09-16 · Last push: 2026-12-20
+- Created: 2026-09-16 · Last push: 2026-12-21
 
 #### internetmerge
 - URL: https://github.com/dikeckaan/internetmerge
@@ -535,14 +528,14 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: (none)
 - Language: JavaScript · Stars: 1 · Forks: 0
 - Topics: none
-- Created: 2020-10-24 · Last push: 2026-12-19
+- Created: 2020-10-24 · Last push: 2026-12-20
 
 #### dikeckaan.github.io
 - URL: https://github.com/dikeckaan/dikeckaan.github.io
 - Description: my web site
 - Language: HTML · Stars: 1 · Forks: 0
 - Topics: none
-- Created: 2019-06-23 · Last push: 2026-12-19
+- Created: 2019-06-23 · Last push: 2026-12-20
 
 #### evren-army
 - URL: https://github.com/dikeckaan/evren-army
@@ -557,6 +550,13 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Language: Python · Stars: 1 · Forks: 0 · License: MIT
 - Topics: none
 - Created: 2025-04-06 · Last push: 2026-12-15
+
+#### nord-linux
+- URL: https://github.com/dikeckaan/nord-linux
+- Description: Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.
+- Language: Shell · Stars: 1 · Forks: 0 · License: GPL-2.0
+- Topics: none
+- Created: 2026-12-02 · Last push: 2026-12-04
 
 #### kindle-apps
 - URL: https://github.com/dikeckaan/kindle-apps
@@ -656,6 +656,13 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2020-10-31 · Last push: 2020-11-01
 
+#### rtl-sdr-web-control
+- URL: https://github.com/dikeckaan/rtl-sdr-web-control
+- Description: (none)
+- Language: Python · Stars: 0 · Forks: 0
+- Topics: none
+- Created: 2026-03-24 · Last push: 2026-12-20
+
 #### bilgi-yarismasi
 - URL: https://github.com/dikeckaan/bilgi-yarismasi
 - Description: Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kurulabilir PWA
@@ -699,13 +706,6 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Topics: none
 - Created: 2026-11-08 · Last push: 2026-12-09
 
-#### nord-linux
-- URL: https://github.com/dikeckaan/nord-linux
-- Description: Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.
-- Language: Shell · Stars: 0 · Forks: 0 · License: GPL-2.0
-- Topics: none
-- Created: 2026-12-02 · Last push: 2026-12-04
-
 #### homebrew-dikecdpi
 - URL: https://github.com/dikeckaan/homebrew-dikecdpi
 - Description: Homebrew tap for Dikec DPI · brew tap dikeckaan/dikecdpi
@@ -747,13 +747,6 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Language: TypeScript · Stars: 0 · Forks: 0 · License: GPL-3.0
 - Topics: none
 - Created: 2026-05-27 · Last push: 2026-05-30
-
-#### rtl-sdr-web-control
-- URL: https://github.com/dikeckaan/rtl-sdr-web-control
-- Description: (none)
-- Language: Python · Stars: 0 · Forks: 0
-- Topics: none
-- Created: 2026-03-24 · Last push: 2026-04-05
 
 #### x2.email
 - URL: https://github.com/dikeckaan/x2.email
