@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:22:39.552Z",
+ "generated": "2026-12-25T10:31:26.942Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1188,
-   "forks": 191,
-   "issues": 37,
+   "stars": 1194,
+   "forks": 192,
+   "issues": 36,
    "fork": false,
    "archived": false,
    "topics": [
@@ -33,7 +33,7 @@
    ],
    "license": "",
    "created": "2026-09-16T18:51:14Z",
-   "pushed": "2026-12-24T10:16:45Z"
+   "pushed": "2026-12-24T10:39:37Z"
   },
   {
    "name": "zte-f50-toolkit",
@@ -73,7 +73,7 @@
    "url": "https://github.com/dikeckaan/mu5358-linux",
    "homepage": "https://kaandikec.com/mu5358-linux/",
    "language": "C",
-   "stars": 17,
+   "stars": 18,
    "forks": 2,
    "issues": 4,
    "fork": false,
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-24T06:17:47Z"
+   "pushed": "2026-12-25T06:19:50Z"
   },
   {
    "name": "internetmerge",
@@ -670,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-23T11:35:58Z"
+   "pushed": "2026-12-24T11:39:04Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -686,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-23T09:58:37Z"
+   "pushed": "2026-12-24T10:22:40Z"
   },
   {
    "name": "evren-army",
