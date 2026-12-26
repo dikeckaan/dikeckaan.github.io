@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:31:26.942Z",
+ "generated": "2026-12-26T09:57:59.302Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1194,
-   "forks": 192,
-   "issues": 36,
+   "stars": 1209,
+   "forks": 197,
+   "issues": 37,
    "fork": false,
    "archived": false,
    "topics": [
@@ -41,7 +41,7 @@
    "url": "https://github.com/dikeckaan/zte-f50-toolkit",
    "homepage": "",
    "language": "C",
-   "stars": 61,
+   "stars": 63,
    "forks": 13,
    "issues": 2,
    "fork": false,
@@ -58,7 +58,7 @@
    "homepage": "",
    "language": "Python",
    "stars": 26,
-   "forks": 2,
+   "forks": 3,
    "issues": 2,
    "fork": false,
    "archived": false,
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-25T06:19:50Z"
+   "pushed": "2026-12-26T06:06:51Z"
   },
   {
    "name": "internetmerge",
@@ -210,6 +210,22 @@
    "license": "CC-BY-4.0",
    "created": "2024-11-23T08:49:32Z",
    "pushed": "2026-12-15T10:32:58Z"
+  },
+  {
+   "name": "magisk-zte-f50-ims-voice-fix",
+   "description": "Magisk overlay for ZTE F50 IMS apk — patches the PhoneStateMonitor SCREEN_OFF handler to stop call drops on screen lock. UNDER DEVELOPMENT: root cause not yet confirmed.",
+   "url": "https://github.com/dikeckaan/magisk-zte-f50-ims-voice-fix",
+   "homepage": "",
+   "language": "Shell",
+   "stars": 5,
+   "forks": 1,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-3.0",
+   "created": "2026-05-19T22:00:51Z",
+   "pushed": "2026-05-20T12:25:01Z"
   },
   {
    "name": "OpenEUICC-5ber",
@@ -298,22 +314,6 @@
    "license": "GPL-3.0",
    "created": "2026-06-12T21:01:30Z",
    "pushed": "2026-06-12T21:47:21Z"
-  },
-  {
-   "name": "magisk-zte-f50-ims-voice-fix",
-   "description": "Magisk overlay for ZTE F50 IMS apk — patches the PhoneStateMonitor SCREEN_OFF handler to stop call drops on screen lock. UNDER DEVELOPMENT: root cause not yet confirmed.",
-   "url": "https://github.com/dikeckaan/magisk-zte-f50-ims-voice-fix",
-   "homepage": "",
-   "language": "Shell",
-   "stars": 4,
-   "forks": 1,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "GPL-3.0",
-   "created": "2026-05-19T22:00:51Z",
-   "pushed": "2026-05-20T12:25:01Z"
   },
   {
    "name": "z590-tomahawk-wifi-hackintosh-efi",
@@ -482,7 +482,7 @@
    "homepage": "",
    "language": "Kotlin",
    "stars": 2,
-   "forks": 0,
+   "forks": 1,
    "issues": 0,
    "fork": false,
    "archived": false,
@@ -670,7 +670,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-24T11:39:04Z"
+   "pushed": "2026-12-25T11:37:52Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -686,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-24T10:22:40Z"
+   "pushed": "2026-12-25T10:31:28Z"
   },
   {
    "name": "evren-army",
@@ -1289,7 +1289,23 @@
    "topics": [],
    "license": "",
    "created": "2026-12-17T14:33:48Z",
-   "pushed": "2026-12-21T12:10:41Z"
+   "pushed": "2026-12-26T06:02:33Z"
+  },
+  {
+   "name": "bilgi-yarismasi",
+   "description": "Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kurulabilir PWA",
+   "url": "https://github.com/dikeckaan/bilgi-yarismasi",
+   "homepage": "",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "issues": 3,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2026-12-16T16:51:50Z",
+   "pushed": "2026-12-26T06:01:32Z"
   },
   {
    "name": "rtl-sdr-web-control",
@@ -1306,22 +1322,6 @@
    "license": "",
    "created": "2026-03-24T21:56:42Z",
    "pushed": "2026-12-20T15:42:31Z"
-  },
-  {
-   "name": "bilgi-yarismasi",
-   "description": "Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kurulabilir PWA",
-   "url": "https://github.com/dikeckaan/bilgi-yarismasi",
-   "homepage": "",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "issues": 3,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-12-16T16:51:50Z",
-   "pushed": "2026-12-19T06:01:47Z"
   },
   {
    "name": "jwtforge",
