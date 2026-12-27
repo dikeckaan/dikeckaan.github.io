@@ -2,11 +2,11 @@
 
 > Abdurrahman Kaan Dikeç (also written Kaan Dikeç or Kaan Dikec; GitHub: dikeckaan) is a computer engineer, developer and musician from Istanbul, Türkiye. Most of his work is close to the hardware: he created mu300-linux, which runs a full Ubuntu or OpenWrt next to Android on the ZTE F50, MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620), together with a flashing toolkit, a VPN module and a family of Magisk modules for those devices. He also builds native macOS apps (easy-vphone), Hackintosh EFIs, a Forza Horizon telemetry dashboard and networking / VPN tools. Almost all of it is open source on GitHub.
 
-Numbers as of 2026-12-26: 112 original public repositories (179 including forks), 1,481 stars and 489 forks on his own repositories, 108 GitHub followers.
+Numbers as of 2026-12-27: 113 original public repositories (180 including forks), 1,494 stars and 491 forks on his own repositories, 109 GitHub followers.
 
 ## Most-starred projects
 
-- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,209 stars)
+- [mu300-linux](https://github.com/dikeckaan/mu300-linux): Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings (website: https://kaandikec.com/mu300-linux/) (1,221 stars)
 - [zte-f50-toolkit](https://github.com/dikeckaan/zte-f50-toolkit): ZTE F50 (5G MiFi) flashing toolkit — B09 downgrade, root, BL unlock, IMEI patch. Built on a custom spd_dump fork. (63 stars)
 - [mu300-linux-vpn](https://github.com/dikeckaan/mu300-linux-vpn): VPN toolkit for MU300 Linux (ZTE F50 / U30 Air): one command for Xray, sing-box, mihomo, WireGuard and OpenVPN profiles, as a module for Ubuntu and OpenWrt (26 stars)
 - [mu5358-linux](https://github.com/dikeckaan/mu5358-linux): OpenWrt on the ZTE U30 Pro (MU5358, UMS9632) 5G hotspot, next to Android, with its round screen as a control panel (website: https://kaandikec.com/mu5358-linux/) (18 stars)
@@ -46,7 +46,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - URL: https://github.com/dikeckaan/mu300-linux
 - Website: https://kaandikec.com/mu300-linux/
 - Description: Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
-- Language: C · Stars: 1209 · Forks: 197
+- Language: C · Stars: 1221 · Forks: 199
 - Topics: 5g, embedded-linux, linux, linux-kernel, openwrt, ubuntu, unisoc, zte
 - Created: 2026-09-16 · Last push: 2026-12-24
 
@@ -346,7 +346,7 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: Native macOS GUI for vphone-cli with VM management and an integrated IPA library
 - Language: Swift · Stars: 14 · Forks: 3
 - Topics: none
-- Created: 2026-09-16 · Last push: 2026-12-26
+- Created: 2026-09-16 · Last push: 2026-12-27
 
 #### internetmerge
 - URL: https://github.com/dikeckaan/internetmerge
@@ -502,6 +502,13 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 
 ### More projects
 
+#### evren-army
+- URL: https://github.com/dikeckaan/evren-army
+- Description: EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)
+- Language: Python · Stars: 2 · Forks: 0 · License: MIT
+- Topics: none
+- Created: 2026-12-13 · Last push: 2026-12-17
+
 #### claude-qwen
 - URL: https://github.com/dikeckaan/claude-qwen
 - Description: Run Claude Code with a local Qwen3.8-27B (or any GGUF) model via llama.cpp on Apple Silicon
@@ -528,21 +535,14 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Description: (none)
 - Language: JavaScript · Stars: 1 · Forks: 0
 - Topics: none
-- Created: 2020-10-24 · Last push: 2026-12-25
+- Created: 2020-10-24 · Last push: 2026-12-26
 
 #### dikeckaan.github.io
 - URL: https://github.com/dikeckaan/dikeckaan.github.io
 - Description: my web site
 - Language: HTML · Stars: 1 · Forks: 0
 - Topics: none
-- Created: 2019-06-23 · Last push: 2026-12-25
-
-#### evren-army
-- URL: https://github.com/dikeckaan/evren-army
-- Description: EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)
-- Language: Python · Stars: 1 · Forks: 0 · License: MIT
-- Topics: none
-- Created: 2026-12-13 · Last push: 2026-12-17
+- Created: 2019-06-23 · Last push: 2026-12-26
 
 #### pi5-fan-control-web
 - URL: https://github.com/dikeckaan/pi5-fan-control-web
@@ -655,6 +655,13 @@ The best way to reach him is the contact form at https://kaandikec.com/#contact 
 - Language: n/a · Stars: 0 · Forks: 1
 - Topics: none
 - Created: 2020-10-31 · Last push: 2020-11-01
+
+#### gta6-trainer
+- URL: https://github.com/dikeckaan/gta6-trainer
+- Description: GTA VI trainer for my own PS5 (data only)
+- Language: C · Stars: 0 · Forks: 0 · License: GPL-3.0
+- Topics: none
+- Created: 2026-12-26 · Last push: 2026-12-26
 
 #### bilgi-yarismasi
 - URL: https://github.com/dikeckaan/bilgi-yarismasi

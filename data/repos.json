@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T09:57:59.302Z",
+ "generated": "2026-12-27T10:16:13.461Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
   "bio": "Computer Engineer, linux lover. Developer",
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
-  "followers": 108,
-  "public_repos": 179
+  "followers": 109,
+  "public_repos": 180
  },
  "repos": [
   {
@@ -16,8 +16,8 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1209,
-   "forks": 197,
+   "stars": 1221,
+   "forks": 199,
    "issues": 37,
    "fork": false,
    "archived": false,
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-26T06:06:51Z"
+   "pushed": "2026-12-27T05:56:05Z"
   },
   {
    "name": "internetmerge",
@@ -444,6 +444,22 @@
    "pushed": "2020-08-20T18:49:15Z"
   },
   {
+   "name": "evren-army",
+   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
+   "url": "https://github.com/dikeckaan/evren-army",
+   "homepage": "",
+   "language": "Python",
+   "stars": 2,
+   "forks": 0,
+   "issues": 1,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-12-13T09:57:06Z",
+   "pushed": "2026-12-17T12:49:21Z"
+  },
+  {
    "name": "clawdbot-cloudflare-worker-ai",
    "description": "Cloudflare Workers AI proxy with OpenAI- and Ollama-compatible endpoints — SSE/NDJSON streaming, bearer-token auth, zero runtime deps beyond Hono.",
    "url": "https://github.com/dikeckaan/clawdbot-cloudflare-worker-ai",
@@ -670,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-25T11:37:52Z"
+   "pushed": "2026-12-26T11:03:37Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -686,23 +702,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-25T10:31:28Z"
-  },
-  {
-   "name": "evren-army",
-   "description": "EVREN LLM API için hibrit router LLM ve MCP ordusu (Claude Code, Codex, Claude Desktop)",
-   "url": "https://github.com/dikeckaan/evren-army",
-   "homepage": "",
-   "language": "Python",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "MIT",
-   "created": "2026-12-13T09:57:06Z",
-   "pushed": "2026-12-17T12:49:21Z"
+   "pushed": "2026-12-26T09:58:00Z"
   },
   {
    "name": "pi5-fan-control-web",
@@ -1274,6 +1274,22 @@
    "license": "MIT",
    "created": "2017-11-22T17:47:13Z",
    "pushed": "2016-09-06T04:01:29Z"
+  },
+  {
+   "name": "gta6-trainer",
+   "description": "GTA VI trainer for my own PS5 (data only)",
+   "url": "https://github.com/dikeckaan/gta6-trainer",
+   "homepage": "",
+   "language": "C",
+   "stars": 0,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-3.0",
+   "created": "2026-12-26T12:23:17Z",
+   "pushed": "2026-12-26T23:06:34Z"
   },
   {
    "name": "simit-savaslari",
