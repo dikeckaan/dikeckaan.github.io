@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:16:13.461Z",
+ "generated": "2026-12-28T11:29:30.506Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,8 +16,8 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1221,
-   "forks": 199,
+   "stars": 1229,
+   "forks": 200,
    "issues": 37,
    "fork": false,
    "archived": false,
@@ -73,7 +73,7 @@
    "url": "https://github.com/dikeckaan/mu5358-linux",
    "homepage": "https://kaandikec.com/mu5358-linux/",
    "language": "C",
-   "stars": 18,
+   "stars": 19,
    "forks": 2,
    "issues": 4,
    "fork": false,
@@ -97,8 +97,8 @@
    "homepage": "",
    "language": "Shell",
    "stars": 16,
-   "forks": 190,
-   "issues": 0,
+   "forks": 191,
+   "issues": 1,
    "fork": false,
    "archived": false,
    "topics": [],
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-27T05:56:05Z"
+   "pushed": "2026-12-28T06:51:41Z"
   },
   {
    "name": "internetmerge",
@@ -686,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-26T11:03:37Z"
+   "pushed": "2026-12-27T11:14:34Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -702,7 +702,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-26T09:58:00Z"
+   "pushed": "2026-12-27T10:16:14Z"
   },
   {
    "name": "pi5-fan-control-web",
@@ -1282,14 +1282,14 @@
    "homepage": "",
    "language": "C",
    "stars": 0,
-   "forks": 0,
-   "issues": 0,
+   "forks": 1,
+   "issues": 1,
    "fork": false,
    "archived": false,
    "topics": [],
    "license": "GPL-3.0",
    "created": "2026-12-26T12:23:17Z",
-   "pushed": "2026-12-26T23:06:34Z"
+   "pushed": "2026-12-28T10:53:11Z"
   },
   {
    "name": "simit-savaslari",
