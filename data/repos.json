@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T11:29:30.506Z",
+ "generated": "2026-12-29T10:57:32.355Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
   "bio": "Computer Engineer, linux lover. Developer",
   "avatar": "https://avatars.githubusercontent.com/u/21171681?v=4",
   "location": "Turkey/Istanbul",
-  "followers": 109,
+  "followers": 111,
   "public_repos": 180
  },
  "repos": [
@@ -16,7 +16,7 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1229,
+   "stars": 1237,
    "forks": 200,
    "issues": 37,
    "fork": false,
@@ -57,7 +57,7 @@
    "url": "https://github.com/dikeckaan/mu300-linux-vpn",
    "homepage": "",
    "language": "Python",
-   "stars": 26,
+   "stars": 27,
    "forks": 3,
    "issues": 2,
    "fork": false,
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-28T06:51:41Z"
+   "pushed": "2026-12-29T07:18:56Z"
   },
   {
    "name": "internetmerge",
@@ -686,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-27T11:14:34Z"
+   "pushed": "2026-12-28T13:18:20Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -702,7 +702,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-27T10:16:14Z"
+   "pushed": "2026-12-28T11:29:32Z"
   },
   {
    "name": "pi5-fan-control-web",
@@ -760,7 +760,7 @@
    "language": "Shell",
    "stars": 1,
    "forks": 0,
-   "issues": 0,
+   "issues": 1,
    "fork": false,
    "archived": false,
    "topics": [],
@@ -1289,7 +1289,7 @@
    "topics": [],
    "license": "GPL-3.0",
    "created": "2026-12-26T12:23:17Z",
-   "pushed": "2026-12-28T10:53:11Z"
+   "pushed": "2026-12-28T20:31:36Z"
   },
   {
    "name": "simit-savaslari",
