@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:57:32.355Z",
+ "generated": "2026-12-30T10:44:31.586Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1237,
-   "forks": 200,
-   "issues": 37,
+   "stars": 1244,
+   "forks": 202,
+   "issues": 41,
    "fork": false,
    "archived": false,
    "topics": [
@@ -41,7 +41,7 @@
    "url": "https://github.com/dikeckaan/zte-f50-toolkit",
    "homepage": "",
    "language": "C",
-   "stars": 63,
+   "stars": 65,
    "forks": 13,
    "issues": 2,
    "fork": false,
@@ -57,7 +57,7 @@
    "url": "https://github.com/dikeckaan/mu300-linux-vpn",
    "homepage": "",
    "language": "Python",
-   "stars": 27,
+   "stars": 28,
    "forks": 3,
    "issues": 2,
    "fork": false,
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-29T07:18:56Z"
+   "pushed": "2026-12-30T06:43:39Z"
   },
   {
    "name": "internetmerge",
@@ -686,7 +686,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-28T13:18:20Z"
+   "pushed": "2026-12-29T12:44:08Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -702,7 +702,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-28T11:29:32Z"
+   "pushed": "2026-12-29T10:57:33Z"
   },
   {
    "name": "pi5-fan-control-web",
