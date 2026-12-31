@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:44:31.586Z",
+ "generated": "2026-12-31T10:54:10.490Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1244,
+   "stars": 1248,
    "forks": 202,
-   "issues": 41,
+   "issues": 43,
    "fork": false,
    "archived": false,
    "topics": [
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2026-12-30T06:43:39Z"
+   "pushed": "2026-12-31T06:40:56Z"
   },
   {
    "name": "internetmerge",
@@ -282,6 +282,22 @@
    "license": "GPL-3.0",
    "created": "2026-06-26T20:56:05Z",
    "pushed": "2026-12-15T10:32:32Z"
+  },
+  {
+   "name": "nord-linux",
+   "description": "Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.",
+   "url": "https://github.com/dikeckaan/nord-linux",
+   "homepage": "",
+   "language": "Shell",
+   "stars": 4,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-2.0",
+   "created": "2026-12-02T13:51:57Z",
+   "pushed": "2026-12-04T06:39:05Z"
   },
   {
    "name": "u30prov2ray",
@@ -686,7 +702,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-29T12:44:08Z"
+   "pushed": "2026-12-30T11:58:24Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -702,7 +718,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-29T10:57:33Z"
+   "pushed": "2026-12-30T10:44:32Z"
   },
   {
    "name": "pi5-fan-control-web",
@@ -751,22 +767,6 @@
    "license": "GPL-3.0",
    "created": "2024-12-02T17:30:55Z",
    "pushed": "2026-12-15T10:32:40Z"
-  },
-  {
-   "name": "nord-linux",
-   "description": "Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.",
-   "url": "https://github.com/dikeckaan/nord-linux",
-   "homepage": "",
-   "language": "Shell",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "GPL-2.0",
-   "created": "2026-12-02T13:51:57Z",
-   "pushed": "2026-12-04T06:39:05Z"
   },
   {
    "name": "kindle-apps",
