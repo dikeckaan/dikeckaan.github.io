@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:04:01.087Z",
+ "generated": "2027-01-02T10:22:34.475Z",
  "user": {
   "login": "dikeckaan",
   "name": "KAAN DIKEC",
@@ -16,9 +16,9 @@
    "url": "https://github.com/dikeckaan/mu300-linux",
    "homepage": "https://kaandikec.com/mu300-linux/",
    "language": "C",
-   "stars": 1254,
-   "forks": 204,
-   "issues": 46,
+   "stars": 1260,
+   "forks": 207,
+   "issues": 48,
    "fork": false,
    "archived": false,
    "topics": [
@@ -97,7 +97,7 @@
    "homepage": "",
    "language": "Shell",
    "stars": 16,
-   "forks": 191,
+   "forks": 190,
    "issues": 1,
    "fork": false,
    "archived": false,
@@ -136,7 +136,7 @@
    "topics": [],
    "license": "",
    "created": "2026-09-16T06:34:56Z",
-   "pushed": "2027-01-01T07:07:53Z"
+   "pushed": "2027-01-02T06:39:36Z"
   },
   {
    "name": "internetmerge",
@@ -212,6 +212,22 @@
    "pushed": "2026-12-15T10:32:58Z"
   },
   {
+   "name": "nord-linux",
+   "description": "Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.",
+   "url": "https://github.com/dikeckaan/nord-linux",
+   "homepage": "",
+   "language": "Shell",
+   "stars": 5,
+   "forks": 0,
+   "issues": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "GPL-2.0",
+   "created": "2026-12-02T13:51:57Z",
+   "pushed": "2026-12-04T06:39:05Z"
+  },
+  {
    "name": "magisk-zte-f50-ims-voice-fix",
    "description": "Magisk overlay for ZTE F50 IMS apk — patches the PhoneStateMonitor SCREEN_OFF handler to stop call drops on screen lock. UNDER DEVELOPMENT: root cause not yet confirmed.",
    "url": "https://github.com/dikeckaan/magisk-zte-f50-ims-voice-fix",
@@ -282,22 +298,6 @@
    "license": "GPL-3.0",
    "created": "2026-06-26T20:56:05Z",
    "pushed": "2026-12-15T10:32:32Z"
-  },
-  {
-   "name": "nord-linux",
-   "description": "Mainline Linux 7.3 + Ubuntu 26.04 (Phosh) on the OnePlus Nord (avicii, SM7250). Experimental, for developers.",
-   "url": "https://github.com/dikeckaan/nord-linux",
-   "homepage": "",
-   "language": "Shell",
-   "stars": 4,
-   "forks": 0,
-   "issues": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "GPL-2.0",
-   "created": "2026-12-02T13:51:57Z",
-   "pushed": "2026-12-04T06:39:05Z"
   },
   {
    "name": "u30prov2ray",
@@ -467,13 +467,13 @@
    "language": "Python",
    "stars": 2,
    "forks": 0,
-   "issues": 1,
+   "issues": 2,
    "fork": false,
    "archived": false,
    "topics": [],
    "license": "MIT",
    "created": "2026-12-13T09:57:06Z",
-   "pushed": "2026-12-17T12:49:21Z"
+   "pushed": "2027-01-02T06:01:44Z"
   },
   {
    "name": "clawdbot-cloudflare-worker-ai",
@@ -702,7 +702,7 @@
    "topics": [],
    "license": "",
    "created": "2020-10-24T21:55:41Z",
-   "pushed": "2026-12-31T12:28:17Z"
+   "pushed": "2027-01-01T12:55:28Z"
   },
   {
    "name": "dikeckaan.github.io",
@@ -718,7 +718,7 @@
    "topics": [],
    "license": "",
    "created": "2019-06-23T07:23:06Z",
-   "pushed": "2026-12-31T10:54:11Z"
+   "pushed": "2027-01-01T11:04:02Z"
   },
   {
    "name": "pi5-fan-control-web",
@@ -1276,6 +1276,22 @@
    "pushed": "2016-09-06T04:01:29Z"
   },
   {
+   "name": "bilgi-yarismasi",
+   "description": "Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kurulabilir PWA",
+   "url": "https://github.com/dikeckaan/bilgi-yarismasi",
+   "homepage": "",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "issues": 3,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "license": "",
+   "created": "2026-12-16T16:51:50Z",
+   "pushed": "2027-01-02T06:01:12Z"
+  },
+  {
    "name": "gta6-trainer",
    "description": "GTA VI trainer for my own PS5 (data only)",
    "url": "https://github.com/dikeckaan/gta6-trainer",
@@ -1306,22 +1322,6 @@
    "license": "",
    "created": "2026-12-17T14:33:48Z",
    "pushed": "2026-12-26T06:02:33Z"
-  },
-  {
-   "name": "bilgi-yarismasi",
-   "description": "Türkçe çok oyunculu bilgi yarışması ve Zortlama (blöf) oyunu — FastAPI + vanilla JS, kurulabilir PWA",
-   "url": "https://github.com/dikeckaan/bilgi-yarismasi",
-   "homepage": "",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "issues": 3,
-   "fork": false,
-   "archived": false,
-   "topics": [],
-   "license": "",
-   "created": "2026-12-16T16:51:50Z",
-   "pushed": "2026-12-26T06:01:32Z"
   },
   {
    "name": "rtl-sdr-web-control",
